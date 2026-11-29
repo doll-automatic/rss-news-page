@@ -5,13 +5,20 @@
     <link>https://raw.githubusercontent.com/doll-automatic/rss-news-page/main/feeds/tech.xml</link>
     <description>Claude が Web 検索で収集したニュース（生成AI、AI企業・サービスの発表、IT業界、スマートフォン・ガジェット、半導体）</description>
     <language>ja</language>
-    <lastBuildDate>Sun, 29 Nov 2026 00:02:33 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 06:01:52 +0000</lastBuildDate>
     <item>
       <title>OpenAIがAppleに反訴、iCloudで「罠」を仕掛けたと主張。サプライヤーへの圧力も指摘</title>
       <link>https://joho-todai.com/openai-countersues-apple-icloud-trap-allegations/</link>
       <guid isPermaLink="true">https://joho-todai.com/openai-countersues-apple-icloud-trap-allegations/</guid>
       <description>【情報大学】OpenAIは営業秘密の窃取やサプライヤーへの圧力を主張する反訴を提出。Appleは反訴を批判している。</description>
       <pubDate>Sun, 29 Nov 2026 00:02:33 +0000</pubDate>
+    </item>
+    <item>
+      <title>Hy3D 3.6 - Tencentの3D生成AI、画像から最大200万面・8Kテクスチャ対応のAPI</title>
+      <link>https://tech-noisy.com/2026/11/29/hy3d-3-6-release/</link>
+      <guid isPermaLink="true">https://tech-noisy.com/2026/11/29/hy3d-3-6-release/</guid>
+      <description>【tech-noisy】Tencentが最新世代の3D大規模モデル「Hy3D 3.6」を発表。画像から最大200万面・8Kテクスチャに対応するAPIを提供する。</description>
+      <pubDate>Sun, 29 Nov 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>中国データ拠点に米半導体と報道 輸出禁止のエヌビディア製</title>
@@ -82,13 +89,6 @@
       <guid isPermaLink="true">https://gigazine.net/news/20261126-cogentic-6-research-papers</guid>
       <description>【GIGAZINE】Googleの研究AIが人の介入なしに数学論文を6本生成し、素因数分解など長年停滞していた分野に進展をもたらしたと伝えている。</description>
       <pubDate>Fri, 27 Nov 2026 06:02:26 +0000</pubDate>
-    </item>
-    <item>
-      <title>日経平均株価が続伸 AI・半導体関連の一角に買い</title>
-      <link>https://nikkei.com/article/DGXZQOFL270F00X21C26A1000000</link>
-      <guid isPermaLink="true">https://nikkei.com/article/DGXZQOFL270F00X21C26A1000000</guid>
-      <description>【日本経済新聞】27日前場の東京株式市場で日経平均が続伸し、キオクシアなどAI・半導体関連株に買いが先行した。</description>
-      <pubDate>Fri, 27 Nov 2026 00:30:00 +0000</pubDate>
     </item>
   </channel>
 </rss>

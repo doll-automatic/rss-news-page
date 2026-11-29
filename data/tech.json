@@ -8,6 +8,14 @@
     "fetched_at": "2026-11-29T00:02:33.859694+00:00"
   },
   {
+    "title": "Hy3D 3.6 - Tencentの3D生成AI、画像から最大200万面・8Kテクスチャ対応のAPI",
+    "link": "https://tech-noisy.com/2026/11/29/hy3d-3-6-release/",
+    "description": "Tencentが最新世代の3D大規模モデル「Hy3D 3.6」を発表。画像から最大200万面・8Kテクスチャに対応するAPIを提供する。",
+    "source": "tech-noisy",
+    "published": "2026-11-29T09:00:00+09:00",
+    "fetched_at": "2026-11-29T06:01:52.044337+00:00"
+  },
+  {
     "title": "中国データ拠点に米半導体と報道 輸出禁止のエヌビディア製",
     "link": "https://news.yahoo.co.jp/articles/3c664d9fbfea2d2f3f76ed839d30af59b034fe51",
     "description": "ブルームバーグ通信は、中国企業2社が上海のデータセンターに、輸出が禁止されているエヌビディア製先端半導体搭載のサーバーを設置していたと報じた。",
@@ -86,13 +94,5 @@
     "source": "GIGAZINE",
     "published": null,
     "fetched_at": "2026-11-27T06:02:26.151338+00:00"
-  },
-  {
-    "title": "日経平均株価が続伸 AI・半導体関連の一角に買い",
-    "link": "https://nikkei.com/article/DGXZQOFL270F00X21C26A1000000",
-    "description": "27日前場の東京株式市場で日経平均が続伸し、キオクシアなどAI・半導体関連株に買いが先行した。",
-    "source": "日本経済新聞",
-    "published": "2026-11-27T09:30:00+09:00",
-    "fetched_at": "2026-11-27T18:02:10.128614+00:00"
   }
 ]
