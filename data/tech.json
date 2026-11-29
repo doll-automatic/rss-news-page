@@ -1,5 +1,21 @@
 [
   {
+    "title": "AI開発、安全対策不備なら立ち入り検査 海外勢も対象の法改正案",
+    "link": "https://www.nikkei.com/article/DGXZQOUA267DC0W6A121C2000000/",
+    "description": "政府はAI法改正案で、高性能AI事業者に安全対策と事故報告を義務づけ、不備があれば立ち入り検査を行う方針。海外企業も対象となる。",
+    "source": "日本経済新聞",
+    "published": null,
+    "fetched_at": "2026-11-29T12:02:21.831547+00:00"
+  },
+  {
+    "title": "AIの安全対策を怠る事業者に初の罰則へ 政府のAI法改正案、2027年の通常国会に提出の方針",
+    "link": "https://8and.jp/2026/11/26/ai%E3%81%AE%E5%AE%89%E5%85%A8%E5%AF%BE%E7%AD%96%E3%82%92%E6%80%A0%E3%82%8B%E4%BA%8B%E6%A5%AD%E8%80%85%E3%81%AB%E5%88%9D%E3%81%AE%E7%BD%B0%E5%89%87%E3%81%B8%E3%80%80%E6%94%BF%E5%BA%9C%E3%81%AEai/",
+    "description": "政府はAI法改正案を2027年の通常国会に提出する方針で、安全対策を怠る事業者への罰則を初めて設ける。",
+    "source": "8and",
+    "published": null,
+    "fetched_at": "2026-11-29T12:02:21.831547+00:00"
+  },
+  {
     "title": "OpenAIがAppleに反訴、iCloudで「罠」を仕掛けたと主張。サプライヤーへの圧力も指摘",
     "link": "https://joho-todai.com/openai-countersues-apple-icloud-trap-allegations/",
     "description": "OpenAIは営業秘密の窃取やサプライヤーへの圧力を主張する反訴を提出。Appleは反訴を批判している。",
@@ -78,21 +94,5 @@
     "source": "Yahoo!ニュース",
     "published": "2026-11-28T09:00:00+09:00",
     "fetched_at": "2026-11-29T00:02:33.859694+00:00"
-  },
-  {
-    "title": "エヌビディア、東南アジア4カ国へのAI半導体の出荷を停止",
-    "link": "https://news.yahoo.co.jp/articles/803b4dad729d8cea13efae83694c45c9fca956fb",
-    "description": "FTの報道として、NVIDIAがインドネシア、マレーシア、シンガポール、タイ向けAIサーバーの出荷停止を製造パートナーに指示したと伝えられた。",
-    "source": "ギズモード・ジャパン/Yahoo!ニュース",
-    "published": null,
-    "fetched_at": "2026-11-27T12:01:59.539325+00:00"
-  },
-  {
-    "title": "GoogleのAIが人間の介入なしに6本の数学論文を生成、素因数分解など数十年停滞していた分野に光",
-    "link": "https://gigazine.net/news/20261126-cogentic-6-research-papers",
-    "description": "Googleの研究AIが人の介入なしに数学論文を6本生成し、素因数分解など長年停滞していた分野に進展をもたらしたと伝えている。",
-    "source": "GIGAZINE",
-    "published": null,
-    "fetched_at": "2026-11-27T06:02:26.151338+00:00"
   }
 ]

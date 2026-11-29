@@ -5,7 +5,14 @@
     <link>https://raw.githubusercontent.com/doll-automatic/rss-news-page/main/feeds/domestic.xml</link>
     <description>Claude が Web 検索で収集したニュース（国内の政治・行政、社会、事件・事故、災害・天気の大きなニュース）</description>
     <language>ja</language>
-    <lastBuildDate>Sun, 29 Nov 2026 06:01:52 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 12:02:21 +0000</lastBuildDate>
+    <item>
+      <title>東京・三軒茶屋駅 “肩ぶつかり”口論に 男性を殴り死亡させたか 32歳の男を逮捕</title>
+      <link>https://news.yahoo.co.jp/articles/95d27cccd2687f333b22e071f55305539578c6be</link>
+      <guid isPermaLink="true">https://news.yahoo.co.jp/articles/95d27cccd2687f333b22e071f55305539578c6be</guid>
+      <description>【テレビ朝日系（ANN）】28日深夜、三軒茶屋駅近くで男性が殴られ死亡。肩がぶつかり口論になったとみられ、29日に32歳の男が傷害致死容疑で逮捕された。</description>
+      <pubDate>Sun, 29 Nov 2026 12:02:21 +0000</pubDate>
+    </item>
     <item>
       <title>新たに２人目が被害訴え刑事告訴 京極町農業法人ミャンマー人暴行疑惑</title>
       <link>https://news.yahoo.co.jp/articles/c22f999e66f6a20cf7767853acf3b5daae427a7b</link>
@@ -70,6 +77,13 @@
       <pubDate>Sat, 28 Nov 2026 06:02:06 +0000</pubDate>
     </item>
     <item>
+      <title>与党、消費税審議の挽回図る 国会会期末にらみ攻防激化</title>
+      <link>https://www.jiji.com/jc/article?k=2026112800237&amp;g=pol&amp;m=rss</link>
+      <guid isPermaLink="true">https://www.jiji.com/jc/article?k=2026112800237&amp;g=pol&amp;m=rss</guid>
+      <description>【時事ドットコム】消費減税関連法案をめぐり、12月12日の会期末をにらんで与野党の攻防が激化している。</description>
+      <pubDate>Sat, 28 Nov 2026 03:00:00 +0000</pubDate>
+    </item>
+    <item>
       <title>北―西日本で大気不安定 気象庁、落雷や突風に注意を</title>
       <link>https://www.chunichi.co.jp/article/1345834</link>
       <guid isPermaLink="true">https://www.chunichi.co.jp/article/1345834</guid>
@@ -89,34 +103,6 @@
       <guid isPermaLink="true">https://news.infoseek.co.jp/article/weathernews_202611280031/</guid>
       <description>【ウェザーニュース/Infoseek】低気圧と前線の影響で全国的に雨や雷となり、夜は朝より気温が下がる見込み。</description>
       <pubDate>Sat, 28 Nov 2026 00:02:15 +0000</pubDate>
-    </item>
-    <item>
-      <title>多重事故で10人軽傷、静岡 10台程度関係か</title>
-      <link>https://news.yahoo.co.jp/articles/b4170fe0ee929f2edbce81739af2a07d8511caf2</link>
-      <guid isPermaLink="true">https://news.yahoo.co.jp/articles/b4170fe0ee929f2edbce81739af2a07d8511caf2</guid>
-      <description>【共同通信/Yahoo!ニュース】静岡県清水町の県道で10台程度が絡む多重事故があり、10人が軽傷を負った。</description>
-      <pubDate>Fri, 27 Nov 2026 12:01:59 +0000</pubDate>
-    </item>
-    <item>
-      <title>駐車場でバックの車にはねられ73歳男性が重傷 福島</title>
-      <link>https://news.yahoo.co.jp/articles/2a1451176c59d0727ed97b8528330b6b0e553128</link>
-      <guid isPermaLink="true">https://news.yahoo.co.jp/articles/2a1451176c59d0727ed97b8528330b6b0e553128</guid>
-      <description>【福島中央テレビ/Yahoo!ニュース】福島県郡山市の駐車場でバックした軽乗用車と歩行者が衝突し、73歳の男性が肋骨骨折の重傷を負った。</description>
-      <pubDate>Fri, 27 Nov 2026 12:01:59 +0000</pubDate>
-    </item>
-    <item>
-      <title>新聞配達をしていた男性（83）がはねられ死亡 車と原付バイクが衝突【香川】</title>
-      <link>https://news.yahoo.co.jp/articles/cbb9a58bbcae0a98b5334c72a67d7cf5585b05c4</link>
-      <guid isPermaLink="true">https://news.yahoo.co.jp/articles/cbb9a58bbcae0a98b5334c72a67d7cf5585b05c4</guid>
-      <description>【RSK山陽放送】27日未明、香川県高松市で軽貨物車と原付バイクが衝突し、原付を運転していた83歳の男性が死亡した。</description>
-      <pubDate>Fri, 27 Nov 2026 06:02:26 +0000</pubDate>
-    </item>
-    <item>
-      <title>社説：政府の安保広報 「陰謀論者」起用を憂う</title>
-      <link>https://news.yahoo.co.jp/articles/3915e5532cbd27d3defe2a9aebf154bb58da104f</link>
-      <guid isPermaLink="true">https://news.yahoo.co.jp/articles/3915e5532cbd27d3defe2a9aebf154bb58da104f</guid>
-      <description>【京都新聞】政府の安全保障広報に陰謀論を発信する人物を起用したことへの批判を取り上げた社説。</description>
-      <pubDate>Fri, 27 Nov 2026 06:02:26 +0000</pubDate>
     </item>
   </channel>
 </rss>

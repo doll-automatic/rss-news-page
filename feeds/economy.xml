@@ -5,7 +5,7 @@
     <link>https://raw.githubusercontent.com/doll-automatic/rss-news-page/main/feeds/economy.xml</link>
     <description>Claude が Web 検索で収集したニュース（日本経済、日経平均・株式市場、為替（円相場）、日銀・金融政策、企業決算）</description>
     <language>ja</language>
-    <lastBuildDate>Sun, 29 Nov 2026 06:01:52 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 12:02:21 +0000</lastBuildDate>
     <item>
       <title>後場の日経平均は984円高でスタート、マイクロニクスやメイコーなどが上昇</title>
       <link>https://finance.yahoo.co.jp/news/detail/ea037ea67f05a4b4272daadefb1b13766637e012</link>
@@ -82,69 +82,6 @@
       <guid isPermaLink="true">https://fx.minkabu.jp/news/385647</guid>
       <description>【みんかぶFX】27日のニューヨーク市場でダウ平均は591ドル高で取引を終えた。</description>
       <pubDate>Fri, 27 Nov 2026 18:53:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>日経平均終値1211円高、キオクシア続伸 「売られすぎ」銘柄に資金</title>
-      <link>https://www.nikkei.com/article/DGXZQOFL270IGTX21C26A1000000/</link>
-      <guid isPermaLink="true">https://www.nikkei.com/article/DGXZQOFL270IGTX21C26A1000000/</guid>
-      <description>【日本経済新聞】日経平均は前日比1211円高の5万8711円で取引を終えた。AI・半導体関連などに買いが優勢となった。</description>
-      <pubDate>Fri, 27 Nov 2026 12:01:59 +0000</pubDate>
-    </item>
-    <item>
-      <title>外為12時 円相場、横ばい圏 159円台前半 商い乏しく</title>
-      <link>https://www.nikkei.com/article/DGXZQOFL271G20X21C26A1000000/</link>
-      <guid isPermaLink="true">https://www.nikkei.com/article/DGXZQOFL271G20X21C26A1000000/</guid>
-      <description>【日本経済新聞】27日正午の円相場は1ドル=159円台前半で横ばい圏の動きとなった。</description>
-      <pubDate>Fri, 27 Nov 2026 12:01:59 +0000</pubDate>
-    </item>
-    <item>
-      <title>日経平均は続伸、アドバンテストが1銘柄で約115円分押し上げ</title>
-      <link>https://minkabu.jp/news/4673523</link>
-      <guid isPermaLink="true">https://minkabu.jp/news/4673523</guid>
-      <description>【フィスコ/みんかぶ】27日前引けの日経平均は続伸し、アドバンテストが指数を大きく押し上げた。</description>
-      <pubDate>Fri, 27 Nov 2026 12:01:59 +0000</pubDate>
-    </item>
-    <item>
-      <title>（まとめ）日経平均は1,211円高の58,711円で続伸 AI・半導体銘柄に買い</title>
-      <link>https://media.monex.co.jp/articles/-/30595</link>
-      <guid isPermaLink="true">https://media.monex.co.jp/articles/-/30595</guid>
-      <description>【マネクリ】AI・半導体関連株への買いが相場を押し上げ、日経平均は大幅続伸した。</description>
-      <pubDate>Fri, 27 Nov 2026 07:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>日経平均大引け：前日比1211.95円高の58711.11円</title>
-      <link>https://zai.diamond.jp/articles/-/499801</link>
-      <guid isPermaLink="true">https://zai.diamond.jp/articles/-/499801</guid>
-      <description>【ザイFX!】27日の日経平均は1211円高の58711円で引け、3日ぶりに5万8000円台を回復した。</description>
-      <pubDate>Fri, 27 Nov 2026 06:30:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>日経平均は170円高でスタート、みずほやIHIなどが上昇</title>
-      <link>https://www.zaikei.co.jp/article/20261127/879382.html</link>
-      <guid isPermaLink="true">https://www.zaikei.co.jp/article/20261127/879382.html</guid>
-      <description>【財経新聞】27日の日経平均は170円高で取引を開始し、みずほやIHIなどが上昇した。</description>
-      <pubDate>Fri, 27 Nov 2026 06:02:26 +0000</pubDate>
-    </item>
-    <item>
-      <title>東京為替：ドル・円は159円22銭付近に下落、日経平均は500円超高</title>
-      <link>https://zaikei.co.jp/article/20261127/879427.html</link>
-      <guid isPermaLink="true">https://zaikei.co.jp/article/20261127/879427.html</guid>
-      <description>【財経新聞】東京市場でドル円は159円22銭付近に下落し、日経平均は500円超の上昇となった。</description>
-      <pubDate>Fri, 27 Nov 2026 06:02:26 +0000</pubDate>
-    </item>
-    <item>
-      <title>日経平均は432円高、寄り後は上げ幅拡大</title>
-      <link>https://jp.investing.com/news/forex-news/article-1771783</link>
-      <guid isPermaLink="true">https://jp.investing.com/news/forex-news/article-1771783</guid>
-      <description>【Investing.com】日経平均は寄り付き後に上げ幅を拡大し、432円高となった。</description>
-      <pubDate>Fri, 27 Nov 2026 06:02:26 +0000</pubDate>
-    </item>
-    <item>
-      <title>外為12時 円相場、横ばい圏 159円台前半 商い乏しく</title>
-      <link>https://nikkei.com/article/DGXZQOFL271G20X21C26A1000000</link>
-      <guid isPermaLink="true">https://nikkei.com/article/DGXZQOFL271G20X21C26A1000000</guid>
-      <description>【日本経済新聞】27日正午の円相場は159円台前半で横ばい圏、商いは乏しかった。</description>
-      <pubDate>Fri, 27 Nov 2026 06:02:26 +0000</pubDate>
     </item>
   </channel>
 </rss>
