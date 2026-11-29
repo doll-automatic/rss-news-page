@@ -1,5 +1,13 @@
 [
   {
+    "title": "千葉の多重事故、女性2人死亡確認",
+    "link": "https://news.yahoo.co.jp/articles/1cc6731d709dc85c5a970bd954597caddc91ae4d",
+    "description": "28日夜、千葉東金道路上り線で横転した車に後続車が追突する多重事故があり、女性2人の死亡が確認された。",
+    "source": "共同通信",
+    "published": "2026-11-29T05:00:00+09:00",
+    "fetched_at": "2026-11-29T00:02:33.859694+00:00"
+  },
+  {
     "title": "イノシシに襲われ7人けが、静岡・清水の市街地 市が駆除",
     "link": "https://www.nikkei.com/article/DGXZQOUD280R10Y6A121C2000000/",
     "description": "静岡市清水区で店舗のガラスを割って侵入したイノシシが男女7人にけがをさせ、約14時間後に市が駆除した。",
@@ -126,13 +134,5 @@
     "source": "時事通信",
     "published": "2026-11-27T12:00:00+09:00",
     "fetched_at": "2026-11-27T18:02:10.128614+00:00"
-  },
-  {
-    "title": "KSBニュース 事件・事故関連の報道",
-    "link": "https://news.ksb.co.jp/ann/article/17084310",
-    "description": "KSBニュースが報じた国内の事件・事故に関する記事。",
-    "source": "KSBニュース",
-    "published": null,
-    "fetched_at": "2026-11-27T00:01:55.230305+00:00"
   }
 ]

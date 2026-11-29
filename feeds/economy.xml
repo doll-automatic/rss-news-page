@@ -5,7 +5,7 @@
     <link>https://raw.githubusercontent.com/doll-automatic/rss-news-page/main/feeds/economy.xml</link>
     <description>Claude が Web 検索で収集したニュース（日本経済、日経平均・株式市場、為替（円相場）、日銀・金融政策、企業決算）</description>
     <language>ja</language>
-    <lastBuildDate>Sat, 28 Nov 2026 18:02:23 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 00:02:33 +0000</lastBuildDate>
     <item>
       <title>後場の日経平均は984円高でスタート、マイクロニクスやメイコーなどが上昇</title>
       <link>https://finance.yahoo.co.jp/news/detail/ea037ea67f05a4b4272daadefb1b13766637e012</link>
@@ -98,6 +98,20 @@
       <pubDate>Fri, 27 Nov 2026 12:01:59 +0000</pubDate>
     </item>
     <item>
+      <title>（まとめ）日経平均は1,211円高の58,711円で続伸 AI・半導体銘柄に買い</title>
+      <link>https://media.monex.co.jp/articles/-/30595</link>
+      <guid isPermaLink="true">https://media.monex.co.jp/articles/-/30595</guid>
+      <description>【マネクリ】AI・半導体関連株への買いが相場を押し上げ、日経平均は大幅続伸した。</description>
+      <pubDate>Fri, 27 Nov 2026 07:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>日経平均大引け：前日比1211.95円高の58711.11円</title>
+      <link>https://zai.diamond.jp/articles/-/499801</link>
+      <guid isPermaLink="true">https://zai.diamond.jp/articles/-/499801</guid>
+      <description>【ザイFX!】27日の日経平均は1211円高の58711円で引け、3日ぶりに5万8000円台を回復した。</description>
+      <pubDate>Fri, 27 Nov 2026 06:30:00 +0000</pubDate>
+    </item>
+    <item>
       <title>日経平均は170円高でスタート、みずほやIHIなどが上昇</title>
       <link>https://www.zaikei.co.jp/article/20261127/879382.html</link>
       <guid isPermaLink="true">https://www.zaikei.co.jp/article/20261127/879382.html</guid>
@@ -126,25 +140,11 @@
       <pubDate>Fri, 27 Nov 2026 06:02:26 +0000</pubDate>
     </item>
     <item>
-      <title>日経平均は反発、AI・半導体関連株に買い戻しも伸び悩む</title>
-      <link>https://www.zaikei.co.jp/article/20261126/879298.html</link>
-      <guid isPermaLink="true">https://www.zaikei.co.jp/article/20261126/879298.html</guid>
-      <description>【財経新聞】26日の日経平均は反発し、AI・半導体関連株に買い戻しが入ったが、一時58,000円台を回復した後は伸び悩んだ。</description>
-      <pubDate>Fri, 27 Nov 2026 00:01:55 +0000</pubDate>
-    </item>
-    <item>
-      <title>日経平均は831円高、今晩の米市場は休場</title>
-      <link>https://jp.investing.com/news/forex-news/article-1771506</link>
-      <guid isPermaLink="true">https://jp.investing.com/news/forex-news/article-1771506</guid>
-      <description>【Investing.com（Fisco）】日経平均は大幅高となった。米市場は感謝祭の祝日で休場となる。</description>
-      <pubDate>Fri, 27 Nov 2026 00:01:55 +0000</pubDate>
-    </item>
-    <item>
-      <title>明日の戦略－伸び悩むもプラスは確保、米国休場であすは材料難</title>
-      <link>https://finance.yahoo.co.jp/news/detail/76eecc7215bb48ae930c64917ba6d2898e4b0c93</link>
-      <guid isPermaLink="true">https://finance.yahoo.co.jp/news/detail/76eecc7215bb48ae930c64917ba6d2898e4b0c93</guid>
-      <description>【トレーダーズ・ウェブ】株式市場は伸び悩みながらもプラスを確保。米国休場のため翌日は材料難が意識されている。</description>
-      <pubDate>Fri, 27 Nov 2026 00:01:55 +0000</pubDate>
+      <title>東証14時 日経平均は上値追い続く 1100円超高 東エレクなど高い</title>
+      <link>https://www.nikkei.com/article/DGXZQOFL274EP0X21C26A1000000/</link>
+      <guid isPermaLink="true">https://www.nikkei.com/article/DGXZQOFL274EP0X21C26A1000000/</guid>
+      <description>【日本経済新聞】東京株式市場で日経平均は1100円超上昇し、東エレクなど半導体株が高い。</description>
+      <pubDate>Fri, 27 Nov 2026 05:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>

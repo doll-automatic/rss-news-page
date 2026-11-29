@@ -104,6 +104,22 @@
     "fetched_at": "2026-11-27T12:01:59.539325+00:00"
   },
   {
+    "title": "（まとめ）日経平均は1,211円高の58,711円で続伸 AI・半導体銘柄に買い",
+    "link": "https://media.monex.co.jp/articles/-/30595",
+    "description": "AI・半導体関連株への買いが相場を押し上げ、日経平均は大幅続伸した。",
+    "source": "マネクリ",
+    "published": "2026-11-27T16:00:00+09:00",
+    "fetched_at": "2026-11-29T00:02:33.859694+00:00"
+  },
+  {
+    "title": "日経平均大引け：前日比1211.95円高の58711.11円",
+    "link": "https://zai.diamond.jp/articles/-/499801",
+    "description": "27日の日経平均は1211円高の58711円で引け、3日ぶりに5万8000円台を回復した。",
+    "source": "ザイFX!",
+    "published": "2026-11-27T15:30:00+09:00",
+    "fetched_at": "2026-11-29T00:02:33.859694+00:00"
+  },
+  {
     "title": "日経平均は170円高でスタート、みずほやIHIなどが上昇",
     "link": "https://www.zaikei.co.jp/article/20261127/879382.html",
     "description": "27日の日経平均は170円高で取引を開始し、みずほやIHIなどが上昇した。",
@@ -136,27 +152,11 @@
     "fetched_at": "2026-11-27T06:02:26.151338+00:00"
   },
   {
-    "title": "日経平均は反発、AI・半導体関連株に買い戻しも伸び悩む",
-    "link": "https://www.zaikei.co.jp/article/20261126/879298.html",
-    "description": "26日の日経平均は反発し、AI・半導体関連株に買い戻しが入ったが、一時58,000円台を回復した後は伸び悩んだ。",
-    "source": "財経新聞",
-    "published": null,
-    "fetched_at": "2026-11-27T00:01:55.230305+00:00"
-  },
-  {
-    "title": "日経平均は831円高、今晩の米市場は休場",
-    "link": "https://jp.investing.com/news/forex-news/article-1771506",
-    "description": "日経平均は大幅高となった。米市場は感謝祭の祝日で休場となる。",
-    "source": "Investing.com（Fisco）",
-    "published": null,
-    "fetched_at": "2026-11-27T00:01:55.230305+00:00"
-  },
-  {
-    "title": "明日の戦略－伸び悩むもプラスは確保、米国休場であすは材料難",
-    "link": "https://finance.yahoo.co.jp/news/detail/76eecc7215bb48ae930c64917ba6d2898e4b0c93",
-    "description": "株式市場は伸び悩みながらもプラスを確保。米国休場のため翌日は材料難が意識されている。",
-    "source": "トレーダーズ・ウェブ",
-    "published": null,
-    "fetched_at": "2026-11-27T00:01:55.230305+00:00"
+    "title": "東証14時 日経平均は上値追い続く 1100円超高 東エレクなど高い",
+    "link": "https://www.nikkei.com/article/DGXZQOFL274EP0X21C26A1000000/",
+    "description": "東京株式市場で日経平均は1100円超上昇し、東エレクなど半導体株が高い。",
+    "source": "日本経済新聞",
+    "published": "2026-11-27T14:00:00+09:00",
+    "fetched_at": "2026-11-29T00:02:33.859694+00:00"
   }
 ]

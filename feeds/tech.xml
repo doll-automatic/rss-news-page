@@ -5,7 +5,14 @@
     <link>https://raw.githubusercontent.com/doll-automatic/rss-news-page/main/feeds/tech.xml</link>
     <description>Claude が Web 検索で収集したニュース（生成AI、AI企業・サービスの発表、IT業界、スマートフォン・ガジェット、半導体）</description>
     <language>ja</language>
-    <lastBuildDate>Sat, 28 Nov 2026 18:02:23 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 00:02:33 +0000</lastBuildDate>
+    <item>
+      <title>OpenAIがAppleに反訴、iCloudで「罠」を仕掛けたと主張。サプライヤーへの圧力も指摘</title>
+      <link>https://joho-todai.com/openai-countersues-apple-icloud-trap-allegations/</link>
+      <guid isPermaLink="true">https://joho-todai.com/openai-countersues-apple-icloud-trap-allegations/</guid>
+      <description>【情報大学】OpenAIは営業秘密の窃取やサプライヤーへの圧力を主張する反訴を提出。Appleは反訴を批判している。</description>
+      <pubDate>Sun, 29 Nov 2026 00:02:33 +0000</pubDate>
+    </item>
     <item>
       <title>中国データ拠点に米半導体と報道 輸出禁止のエヌビディア製</title>
       <link>https://news.yahoo.co.jp/articles/3c664d9fbfea2d2f3f76ed839d30af59b034fe51</link>
@@ -54,6 +61,13 @@
       <guid isPermaLink="true">https://news.infoseek.co.jp/article/itmedia_mobile_20261126055/</guid>
       <description>【ITmedia Mobile/Infoseek】通話内容をAIが分析し特殊詐欺の恐れを知らせる機能や、書類撮影の補正機能を備えたシンプルスマホ8が発売された。</description>
       <pubDate>Sat, 28 Nov 2026 00:02:15 +0000</pubDate>
+    </item>
+    <item>
+      <title>OpenAIがAppleを反訴 AI巡り対立</title>
+      <link>https://news.yahoo.co.jp/pickup/6604317</link>
+      <guid isPermaLink="true">https://news.yahoo.co.jp/pickup/6604317</guid>
+      <description>【Yahoo!ニュース】OpenAIは27日、Appleが営業秘密を盗用しサプライヤーの協業を妨げたとして、米連邦地裁に反訴した。</description>
+      <pubDate>Sat, 28 Nov 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>エヌビディア、東南アジア4カ国へのAI半導体の出荷を停止</title>

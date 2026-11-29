@@ -1,5 +1,13 @@
 [
   {
+    "title": "OpenAIがAppleに反訴、iCloudで「罠」を仕掛けたと主張。サプライヤーへの圧力も指摘",
+    "link": "https://joho-todai.com/openai-countersues-apple-icloud-trap-allegations/",
+    "description": "OpenAIは営業秘密の窃取やサプライヤーへの圧力を主張する反訴を提出。Appleは反訴を批判している。",
+    "source": "情報大学",
+    "published": null,
+    "fetched_at": "2026-11-29T00:02:33.859694+00:00"
+  },
+  {
     "title": "中国データ拠点に米半導体と報道 輸出禁止のエヌビディア製",
     "link": "https://news.yahoo.co.jp/articles/3c664d9fbfea2d2f3f76ed839d30af59b034fe51",
     "description": "ブルームバーグ通信は、中国企業2社が上海のデータセンターに、輸出が禁止されているエヌビディア製先端半導体搭載のサーバーを設置していたと報じた。",
@@ -54,6 +62,14 @@
     "source": "ITmedia Mobile/Infoseek",
     "published": null,
     "fetched_at": "2026-11-28T00:02:15.109613+00:00"
+  },
+  {
+    "title": "OpenAIがAppleを反訴 AI巡り対立",
+    "link": "https://news.yahoo.co.jp/pickup/6604317",
+    "description": "OpenAIは27日、Appleが営業秘密を盗用しサプライヤーの協業を妨げたとして、米連邦地裁に反訴した。",
+    "source": "Yahoo!ニュース",
+    "published": "2026-11-28T09:00:00+09:00",
+    "fetched_at": "2026-11-29T00:02:33.859694+00:00"
   },
   {
     "title": "エヌビディア、東南アジア4カ国へのAI半導体の出荷を停止",
