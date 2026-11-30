@@ -5,7 +5,7 @@
     <link>https://raw.githubusercontent.com/doll-automatic/rss-news-page/main/feeds/tech.xml</link>
     <description>Claude が Web 検索で収集したニュース（生成AI、AI企業・サービスの発表、IT業界、スマートフォン・ガジェット、半導体）</description>
     <language>ja</language>
-    <lastBuildDate>Mon, 30 Nov 2026 12:02:29 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 18:02:27 +0000</lastBuildDate>
     <item>
       <title>トランプ氏、Nvidiaの新型AIチップ2種公開を予告「Blackwellは旧式になる」</title>
       <link>https://finance.biggo.jp/news/81ba42f3-4375-4f2b-a940-b60697861cb0</link>
@@ -54,13 +54,6 @@
       <guid isPermaLink="true">https://tech-noisy.com/2026/11/29/hy3d-3-6-release/</guid>
       <description>【tech-noisy】Tencentが最新世代の3D大規模モデル「Hy3D 3.6」を発表。画像から最大200万面・8Kテクスチャに対応するAPIを提供する。</description>
       <pubDate>Sun, 29 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>中国データ拠点に米半導体と報道 輸出禁止のエヌビディア製</title>
-      <link>https://news.yahoo.co.jp/articles/3c664d9fbfea2d2f3f76ed839d30af59b034fe51</link>
-      <guid isPermaLink="true">https://news.yahoo.co.jp/articles/3c664d9fbfea2d2f3f76ed839d30af59b034fe51</guid>
-      <description>【共同通信】ブルームバーグ通信は、中国企業2社が上海のデータセンターに、輸出が禁止されているエヌビディア製先端半導体搭載のサーバーを設置していたと報じた。</description>
-      <pubDate>Sat, 28 Nov 2026 18:02:23 +0000</pubDate>
     </item>
   </channel>
 </rss>

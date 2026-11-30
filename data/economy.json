@@ -1,5 +1,13 @@
 [
   {
+    "title": "午後3時のドルは159円半ばで膠着、日銀総裁発言は想定内 株高で底堅さも",
+    "link": "https://news.infoseek.co.jp/article/30reutersJAPAN_KBN3X50K6/",
+    "description": "午後3時のドル円は159円半ばで膠着。日銀総裁発言は想定内と受け止められ、株高で円は底堅さも見せた。",
+    "source": "ロイター/Infoseek",
+    "published": "2026-11-30T15:00:00+09:00",
+    "fetched_at": "2026-11-30T18:02:27.945096+00:00"
+  },
+  {
     "title": "外為12時 円相場、下落 159円台半ば 日米株高で 対ユーロは上昇",
     "link": "https://nikkei.com/article/DGXZQOFL302HR0Q6A131C2000000",
     "description": "30日正午の円相場は1ドル=159円台半ばで、日米株高によるリスク選好から小幅に円安・ドル高となった。",
@@ -30,6 +38,14 @@
     "source": "日本経済新聞",
     "published": "2026-11-30T11:30:00+09:00",
     "fetched_at": "2026-11-30T06:02:05.259907+00:00"
+  },
+  {
+    "title": "日経平均は大幅に３日続伸、ＡＩ半導体関連の見直しが指数押し上げ＝３０日前引け",
+    "link": "https://finance.yahoo.co.jp/news/detail/11ae5edbefcee3b87af05aff0c45b048b40a7b91",
+    "description": "30日前場の東京株式市場で日経平均は大幅に3日続伸。AI・半導体関連株の見直し買いが指数を押し上げた。",
+    "source": "Yahoo!ファイナンス",
+    "published": "2026-11-30T11:30:00+09:00",
+    "fetched_at": "2026-11-30T18:02:27.945096+00:00"
   },
   {
     "title": "【本日の東京株式市場見通し】米半導体株高で５万９０００円回復を探る展開か――植田日銀総裁の発言が焦点",
@@ -70,21 +86,5 @@
     "source": "OANDA証券",
     "published": null,
     "fetched_at": "2026-11-29T18:01:41.679866+00:00"
-  },
-  {
-    "title": "後場の日経平均は984円高でスタート、マイクロニクスやメイコーなどが上昇",
-    "link": "https://finance.yahoo.co.jp/news/detail/ea037ea67f05a4b4272daadefb1b13766637e012",
-    "description": "27日後場の東京株式市場で日経平均は984円高でスタートし、半導体関連などが上昇した。",
-    "source": "フィスコ",
-    "published": null,
-    "fetched_at": "2026-11-28T18:02:23.953801+00:00"
-  },
-  {
-    "title": "〔東京外為〕ドル、159円台前半＝株高や米金利上昇受け堅調（27日午後5時）",
-    "link": "https://news.yahoo.co.jp/articles/e381272a1913e8a2aa4f20dcdd8a479cf56d3317",
-    "description": "27日午後5時の東京外為市場で、ドルは株高や米金利上昇を受け1ドル=159円台前半で堅調に推移した。",
-    "source": "時事通信",
-    "published": null,
-    "fetched_at": "2026-11-28T18:02:23.953801+00:00"
   }
 ]
