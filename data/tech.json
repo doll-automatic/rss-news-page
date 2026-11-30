@@ -1,5 +1,13 @@
 [
   {
+    "title": "トランプ氏、Nvidiaの新型AIチップ2種公開を予告「Blackwellは旧式になる」",
+    "link": "https://finance.biggo.jp/news/81ba42f3-4375-4f2b-a940-b60697861cb0",
+    "description": "トランプ米大統領が、Nvidiaが近くBlackwellを旧式にする新型AIチップ2種を公開すると予告した。製品名や時期は未発表で、フアンCEOは12月に議会へ出席予定。",
+    "source": "BigGo ファイナンス",
+    "published": "2026-11-30T09:00:00+09:00",
+    "fetched_at": "2026-11-30T06:02:05.259907+00:00"
+  },
+  {
     "title": "前場に注目すべき3つのポイント～半導体やAI関連株のリバウンド機運が高まる～",
     "link": "https://zaikei.co.jp/article/20261130/879655.html",
     "description": "27日の米国市場で半導体株が大きく上昇したことを受け、30日の東京市場では半導体・AI関連株の買い戻しが見込まれると伝えた。",
@@ -78,21 +86,5 @@
     "source": "ギズモード・ジャパン",
     "published": null,
     "fetched_at": "2026-11-28T06:02:06.166539+00:00"
-  },
-  {
-    "title": "空冷ファン内蔵スマホが当たり前に？ vivo「iQOO Neo12」は185Hz表示と9000mAhバッテリーでゲーム特化",
-    "link": "https://www.itmedia.co.jp/mobile/articles/2611/28/news001.html",
-    "description": "vivoの中国向けゲーム特化スマホ「iQOO Neo12」を紹介。Snapdragon 8 Elite Gen 5、最大185Hz表示、空冷ファン内蔵が特徴。",
-    "source": "ITmedia Mobile",
-    "published": null,
-    "fetched_at": "2026-11-28T00:02:15.109613+00:00"
-  },
-  {
-    "title": "ソフトバンクが「シンプルスマホ8」発売 AIが詐欺電話を判定、書類のゆがみ補正撮影も",
-    "link": "https://news.infoseek.co.jp/article/itmedia_mobile_20261126055/",
-    "description": "通話内容をAIが分析し特殊詐欺の恐れを知らせる機能や、書類撮影の補正機能を備えたシンプルスマホ8が発売された。",
-    "source": "ITmedia Mobile/Infoseek",
-    "published": null,
-    "fetched_at": "2026-11-28T00:02:15.109613+00:00"
   }
 ]

@@ -5,7 +5,14 @@
     <link>https://raw.githubusercontent.com/doll-automatic/rss-news-page/main/feeds/tech.xml</link>
     <description>Claude が Web 検索で収集したニュース（生成AI、AI企業・サービスの発表、IT業界、スマートフォン・ガジェット、半導体）</description>
     <language>ja</language>
-    <lastBuildDate>Mon, 30 Nov 2026 00:02:00 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 06:02:05 +0000</lastBuildDate>
+    <item>
+      <title>トランプ氏、Nvidiaの新型AIチップ2種公開を予告「Blackwellは旧式になる」</title>
+      <link>https://finance.biggo.jp/news/81ba42f3-4375-4f2b-a940-b60697861cb0</link>
+      <guid isPermaLink="true">https://finance.biggo.jp/news/81ba42f3-4375-4f2b-a940-b60697861cb0</guid>
+      <description>【BigGo ファイナンス】トランプ米大統領が、Nvidiaが近くBlackwellを旧式にする新型AIチップ2種を公開すると予告した。製品名や時期は未発表で、フアンCEOは12月に議会へ出席予定。</description>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>前場に注目すべき3つのポイント～半導体やAI関連株のリバウンド機運が高まる～</title>
       <link>https://zaikei.co.jp/article/20261130/879655.html</link>
@@ -75,20 +82,6 @@
       <guid isPermaLink="true">https://www.gizmodo.jp/article/2611-nvidia-southeast-asia-ai-chip-ban/</guid>
       <description>【ギズモード・ジャパン】エヌビディアが中国企業による規制迂回を防ぐため、東南アジア4カ国向けの出荷停止を取引先に求めたと報じられた。</description>
       <pubDate>Sat, 28 Nov 2026 06:02:06 +0000</pubDate>
-    </item>
-    <item>
-      <title>空冷ファン内蔵スマホが当たり前に？ vivo「iQOO Neo12」は185Hz表示と9000mAhバッテリーでゲーム特化</title>
-      <link>https://www.itmedia.co.jp/mobile/articles/2611/28/news001.html</link>
-      <guid isPermaLink="true">https://www.itmedia.co.jp/mobile/articles/2611/28/news001.html</guid>
-      <description>【ITmedia Mobile】vivoの中国向けゲーム特化スマホ「iQOO Neo12」を紹介。Snapdragon 8 Elite Gen 5、最大185Hz表示、空冷ファン内蔵が特徴。</description>
-      <pubDate>Sat, 28 Nov 2026 00:02:15 +0000</pubDate>
-    </item>
-    <item>
-      <title>ソフトバンクが「シンプルスマホ8」発売 AIが詐欺電話を判定、書類のゆがみ補正撮影も</title>
-      <link>https://news.infoseek.co.jp/article/itmedia_mobile_20261126055/</link>
-      <guid isPermaLink="true">https://news.infoseek.co.jp/article/itmedia_mobile_20261126055/</guid>
-      <description>【ITmedia Mobile/Infoseek】通話内容をAIが分析し特殊詐欺の恐れを知らせる機能や、書類撮影の補正機能を備えたシンプルスマホ8が発売された。</description>
-      <pubDate>Sat, 28 Nov 2026 00:02:15 +0000</pubDate>
     </item>
   </channel>
 </rss>

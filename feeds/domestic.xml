@@ -5,7 +5,14 @@
     <link>https://raw.githubusercontent.com/doll-automatic/rss-news-page/main/feeds/domestic.xml</link>
     <description>Claude が Web 検索で収集したニュース（国内の政治・行政、社会、事件・事故、災害・天気の大きなニュース）</description>
     <language>ja</language>
-    <lastBuildDate>Mon, 30 Nov 2026 00:02:00 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 06:02:05 +0000</lastBuildDate>
+    <item>
+      <title>埼玉県八潮市で住宅全焼、2人死亡</title>
+      <link>https://news.yahoo.co.jp/articles/d5601c6a2211469099d23a0bc45839837966d908</link>
+      <guid isPermaLink="true">https://news.yahoo.co.jp/articles/d5601c6a2211469099d23a0bc45839837966d908</guid>
+      <description>【共同通信】30日早朝、埼玉県八潮市で木造2階建て住宅が全焼し、焼け跡から2人の遺体が見つかった。住人の20代姉妹と連絡が取れておらず、警察が身元確認と出火原因を調べている。</description>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>秋篠宮さま、６１歳に 改正皇室典範「一つ一つ丁寧に」</title>
       <link>https://www.jiji.com/jc/article?k=2026113000003&amp;g=soc&amp;m=rss</link>
@@ -96,34 +103,6 @@
       <guid isPermaLink="true">https://www.tokyo-np.co.jp/article/530967</guid>
       <description>【東京新聞】文科省の入札関連システムに不正アクセスがあり、企業名など最大約16万件が漏えいした可能性がある。</description>
       <pubDate>Sat, 28 Nov 2026 06:02:06 +0000</pubDate>
-    </item>
-    <item>
-      <title>与党、消費税審議の挽回図る 国会会期末にらみ攻防激化</title>
-      <link>https://www.jiji.com/jc/article?k=2026112800237&amp;g=pol&amp;m=rss</link>
-      <guid isPermaLink="true">https://www.jiji.com/jc/article?k=2026112800237&amp;g=pol&amp;m=rss</guid>
-      <description>【時事ドットコム】消費減税関連法案をめぐり、12月12日の会期末をにらんで与野党の攻防が激化している。</description>
-      <pubDate>Sat, 28 Nov 2026 03:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>北―西日本で大気不安定 気象庁、落雷や突風に注意を</title>
-      <link>https://www.chunichi.co.jp/article/1345834</link>
-      <guid isPermaLink="true">https://www.chunichi.co.jp/article/1345834</guid>
-      <description>【中日新聞Web】低気圧と前線の影響で北〜西日本は29日にかけて大気の状態が非常に不安定になり、気象庁が落雷や突風、ひょうに注意を呼びかけている。</description>
-      <pubDate>Sat, 28 Nov 2026 00:02:15 +0000</pubDate>
-    </item>
-    <item>
-      <title>宮城の山中に２遺体 １人は横浜の女子高校生か</title>
-      <link>https://373news.com/news/national/detail/2026112701001949</link>
-      <guid isPermaLink="true">https://373news.com/news/national/detail/2026112701001949</guid>
-      <description>【南日本新聞/共同通信】宮城県七ヶ宿町の山中で見つかった2遺体のうち1人は、行方不明だった横浜市の女子高校生の可能性があり、神奈川県警が調べている。</description>
-      <pubDate>Sat, 28 Nov 2026 00:02:15 +0000</pubDate>
-    </item>
-    <item>
-      <title>今日11月28日(土)の天気予報 低気圧と前線で広く雨や雷 夜は朝より冷える</title>
-      <link>https://news.infoseek.co.jp/article/weathernews_202611280031/</link>
-      <guid isPermaLink="true">https://news.infoseek.co.jp/article/weathernews_202611280031/</guid>
-      <description>【ウェザーニュース/Infoseek】低気圧と前線の影響で全国的に雨や雷となり、夜は朝より気温が下がる見込み。</description>
-      <pubDate>Sat, 28 Nov 2026 00:02:15 +0000</pubDate>
     </item>
   </channel>
 </rss>
