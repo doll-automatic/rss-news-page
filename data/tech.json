@@ -1,5 +1,13 @@
 [
   {
+    "title": "前場に注目すべき3つのポイント～半導体やAI関連株のリバウンド機運が高まる～",
+    "link": "https://zaikei.co.jp/article/20261130/879655.html",
+    "description": "27日の米国市場で半導体株が大きく上昇したことを受け、30日の東京市場では半導体・AI関連株の買い戻しが見込まれると伝えた。",
+    "source": "財経新聞",
+    "published": "2026-11-30T08:00:00+09:00",
+    "fetched_at": "2026-11-30T00:02:00.542780+00:00"
+  },
+  {
     "title": "AI開発、安全対策不備なら立ち入り検査 海外勢も対象の法改正案",
     "link": "https://www.nikkei.com/article/DGXZQOUA267DC0W6A121C2000000/",
     "description": "政府はAI法改正案で、高性能AI事業者に安全対策と事故報告を義務づけ、不備があれば立ち入り検査を行う方針。海外企業も対象となる。",
@@ -86,13 +94,5 @@
     "source": "ITmedia Mobile/Infoseek",
     "published": null,
     "fetched_at": "2026-11-28T00:02:15.109613+00:00"
-  },
-  {
-    "title": "OpenAIがAppleを反訴 AI巡り対立",
-    "link": "https://news.yahoo.co.jp/pickup/6604317",
-    "description": "OpenAIは27日、Appleが営業秘密を盗用しサプライヤーの協業を妨げたとして、米連邦地裁に反訴した。",
-    "source": "Yahoo!ニュース",
-    "published": "2026-11-28T09:00:00+09:00",
-    "fetched_at": "2026-11-29T00:02:33.859694+00:00"
   }
 ]

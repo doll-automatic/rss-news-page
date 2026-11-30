@@ -5,7 +5,14 @@
     <link>https://raw.githubusercontent.com/doll-automatic/rss-news-page/main/feeds/domestic.xml</link>
     <description>Claude が Web 検索で収集したニュース（国内の政治・行政、社会、事件・事故、災害・天気の大きなニュース）</description>
     <language>ja</language>
-    <lastBuildDate>Sun, 29 Nov 2026 18:01:41 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 00:02:00 +0000</lastBuildDate>
+    <item>
+      <title>秋篠宮さま、６１歳に 改正皇室典範「一つ一つ丁寧に」</title>
+      <link>https://www.jiji.com/jc/article?k=2026113000003&amp;g=soc&amp;m=rss</link>
+      <guid isPermaLink="true">https://www.jiji.com/jc/article?k=2026113000003&amp;g=soc&amp;m=rss</guid>
+      <description>【時事ドットコム】秋篠宮さまが61歳の誕生日を迎え、改正皇室典範について宮内庁に丁寧な運用を求めた。公務の縮小にも言及した。</description>
+      <pubDate>Sun, 29 Nov 2026 15:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>東京・三軒茶屋駅 “肩ぶつかり”口論に 男性を殴り死亡させたか 32歳の男を逮捕</title>
       <link>https://news.yahoo.co.jp/articles/95d27cccd2687f333b22e071f55305539578c6be</link>
@@ -40,6 +47,20 @@
       <guid isPermaLink="true">https://www.tokyo-np.co.jp/article/531216</guid>
       <description>【東京新聞】宮城県七ヶ宿町の山中で2人の遺体が見つかり、うち1人は行方不明の横浜市の女子高校生の可能性があるとして警察が調べている。</description>
       <pubDate>Sat, 28 Nov 2026 18:02:23 +0000</pubDate>
+    </item>
+    <item>
+      <title>千葉東金道路で５台絡む事故、女性２人死亡…上り線中野ＩＣ―高田ＩＣ間が通行止め</title>
+      <link>https://news.yahoo.co.jp/articles/8ee2071c57e65737dced2735541c8e51f2afd191</link>
+      <guid isPermaLink="true">https://news.yahoo.co.jp/articles/8ee2071c57e65737dced2735541c8e51f2afd191</guid>
+      <description>【読売新聞オンライン】28日夜、千葉東金道路上り線で横転した軽乗用車に後続車が追突し、女性2人が死亡。一時通行止めとなった。</description>
+      <pubDate>Sat, 28 Nov 2026 15:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>内閣支持率横ば い41％ 世論調査（毎日新聞）</title>
+      <link>https://news.yahoo.co.jp/articles/b778f8034fcd39aa28ae8076458f12be5a927cde</link>
+      <guid isPermaLink="true">https://news.yahoo.co.jp/articles/b778f8034fcd39aa28ae8076458f12be5a927cde</guid>
+      <description>【毎日新聞】毎日新聞の世論調査で高市内閣の支持率は41%。不支持率との関係が注目されている。</description>
+      <pubDate>Sat, 28 Nov 2026 15:00:00 +0000</pubDate>
     </item>
     <item>
       <title>関文科相の問責決議案、4票差で否決 参院は減税法案の審議再開へ</title>
