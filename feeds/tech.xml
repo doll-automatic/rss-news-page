@@ -5,12 +5,19 @@
     <link>https://raw.githubusercontent.com/doll-automatic/rss-news-page/main/feeds/tech.xml</link>
     <description>Claude が Web 検索で収集したニュース（生成AI、AI企業・サービスの発表、IT業界、スマートフォン・ガジェット、半導体）</description>
     <language>ja</language>
-    <lastBuildDate>Mon, 30 Nov 2026 06:02:05 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 12:02:29 +0000</lastBuildDate>
     <item>
       <title>トランプ氏、Nvidiaの新型AIチップ2種公開を予告「Blackwellは旧式になる」</title>
       <link>https://finance.biggo.jp/news/81ba42f3-4375-4f2b-a940-b60697861cb0</link>
       <guid isPermaLink="true">https://finance.biggo.jp/news/81ba42f3-4375-4f2b-a940-b60697861cb0</guid>
       <description>【BigGo ファイナンス】トランプ米大統領が、Nvidiaが近くBlackwellを旧式にする新型AIチップ2種を公開すると予告した。製品名や時期は未発表で、フアンCEOは12月に議会へ出席予定。</description>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>GTA6をプレイできるAI「ZETA」が登場</title>
+      <link>https://gigazine.net/news/20261130-moss-zeta-gaming-ai/</link>
+      <guid isPermaLink="true">https://gigazine.net/news/20261130-moss-zeta-gaming-ai/</guid>
+      <description>【GIGAZINE】GTA6をプレイできるゲーミングAI「ZETA」が登場したことをGIGAZINEが伝えている。</description>
       <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
@@ -54,34 +61,6 @@
       <guid isPermaLink="true">https://news.yahoo.co.jp/articles/3c664d9fbfea2d2f3f76ed839d30af59b034fe51</guid>
       <description>【共同通信】ブルームバーグ通信は、中国企業2社が上海のデータセンターに、輸出が禁止されているエヌビディア製先端半導体搭載のサーバーを設置していたと報じた。</description>
       <pubDate>Sat, 28 Nov 2026 18:02:23 +0000</pubDate>
-    </item>
-    <item>
-      <title>新興市場見通し：押し目買い優勢に、AI・半導体関連株底打ち機運で短期トレード復活</title>
-      <link>https://s.kabutan.jp/news/n202611280142</link>
-      <guid isPermaLink="true">https://s.kabutan.jp/news/n202611280142</guid>
-      <description>【株探】AI・半導体関連株に底打ちの機運が出て、新興市場では押し目買いが優勢になるとの見通し。</description>
-      <pubDate>Sat, 28 Nov 2026 12:02:11 +0000</pubDate>
-    </item>
-    <item>
-      <title>米株先物が上昇、エヌビディアやアンソロピックなど時間外取引でAI関連株が反発</title>
-      <link>https://forbesjapan.com/articles/detail/108977</link>
-      <guid isPermaLink="true">https://forbesjapan.com/articles/detail/108977</guid>
-      <description>【Forbes JAPAN】時間外取引でエヌビディアやAMDなどAI関連株が反発し、米株先物も上昇した。</description>
-      <pubDate>Sat, 28 Nov 2026 12:02:11 +0000</pubDate>
-    </item>
-    <item>
-      <title>米株先物が上昇、エヌビディアやアンソロピックなど時間外取引でAI関連株が反発</title>
-      <link>https://news.yahoo.co.jp/articles/511a00a24014849f2feb0bca87de331592d3b887</link>
-      <guid isPermaLink="true">https://news.yahoo.co.jp/articles/511a00a24014849f2feb0bca87de331592d3b887</guid>
-      <description>【Forbes JAPAN】米株先物が上昇し、エヌビディアやアンソロピックなどAI関連株が時間外取引で反発した。</description>
-      <pubDate>Sat, 28 Nov 2026 06:02:06 +0000</pubDate>
-    </item>
-    <item>
-      <title>エヌビディア、東南アジア4カ国へのAI半導体の出荷を停止</title>
-      <link>https://www.gizmodo.jp/article/2611-nvidia-southeast-asia-ai-chip-ban/</link>
-      <guid isPermaLink="true">https://www.gizmodo.jp/article/2611-nvidia-southeast-asia-ai-chip-ban/</guid>
-      <description>【ギズモード・ジャパン】エヌビディアが中国企業による規制迂回を防ぐため、東南アジア4カ国向けの出荷停止を取引先に求めたと報じられた。</description>
-      <pubDate>Sat, 28 Nov 2026 06:02:06 +0000</pubDate>
     </item>
   </channel>
 </rss>

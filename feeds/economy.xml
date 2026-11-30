@@ -5,12 +5,26 @@
     <link>https://raw.githubusercontent.com/doll-automatic/rss-news-page/main/feeds/economy.xml</link>
     <description>Claude が Web 検索で収集したニュース（日本経済、日経平均・株式市場、為替（円相場）、日銀・金融政策、企業決算）</description>
     <language>ja</language>
-    <lastBuildDate>Mon, 30 Nov 2026 06:02:05 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 12:02:29 +0000</lastBuildDate>
     <item>
       <title>外為12時 円相場、下落 159円台半ば 日米株高で 対ユーロは上昇</title>
       <link>https://nikkei.com/article/DGXZQOFL302HR0Q6A131C2000000</link>
       <guid isPermaLink="true">https://nikkei.com/article/DGXZQOFL302HR0Q6A131C2000000</guid>
       <description>【日本経済新聞】30日正午の円相場は1ドル=159円台半ばで、日米株高によるリスク選好から小幅に円安・ドル高となった。</description>
+      <pubDate>Mon, 30 Nov 2026 03:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>東京為替：ドル・円は159円66銭まで上昇、日経平均は大幅高</title>
+      <link>https://jp.investing.com/news/forex-news/article-1772708</link>
+      <guid isPermaLink="true">https://jp.investing.com/news/forex-news/article-1772708</guid>
+      <description>【Fisco/Investing.com】30日の東京外為市場でドル・円は159円66銭まで上昇した。</description>
+      <pubDate>Mon, 30 Nov 2026 03:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>日経平均900円超急騰で5万9000円台回復、植田総裁の円安発言と新NISA勢の心得</title>
+      <link>https://8and.jp/2026/11/30/%E6%97%A5%E7%B5%8C%E5%B9%B3%E5%9D%87900%E5%86%86%E8%B6%85%E6%80%A5%E9%A8%B0%E3%81%A75%E4%B8%879000%E5%86%86%E5%8F%B0%E5%9B%9E%E5%BE%A9%E3%80%81%E6%A4%8D%E7%94%B0%E7%B7%8F%E8%A3%81%E3%81%AE%E5%86%86/</link>
+      <guid isPermaLink="true">https://8and.jp/2026/11/30/%E6%97%A5%E7%B5%8C%E5%B9%B3%E5%9D%87900%E5%86%86%E8%B6%85%E6%80%A5%E9%A8%B0%E3%81%A75%E4%B8%879000%E5%86%86%E5%8F%B0%E5%9B%9E%E5%BE%A9%E3%80%81%E6%A4%8D%E7%94%B0%E7%B7%8F%E8%A3%81%E3%81%AE%E5%86%86/</guid>
+      <description>【8and】日経平均が900円超急騰し5万9000円台を回復。植田日銀総裁の円安に関する発言も注目された。</description>
       <pubDate>Mon, 30 Nov 2026 03:00:00 +0000</pubDate>
     </item>
     <item>
@@ -68,34 +82,6 @@
       <guid isPermaLink="true">https://news.yahoo.co.jp/articles/e381272a1913e8a2aa4f20dcdd8a479cf56d3317</guid>
       <description>【時事通信】27日午後5時の東京外為市場で、ドルは株高や米金利上昇を受け1ドル=159円台前半で堅調に推移した。</description>
       <pubDate>Sat, 28 Nov 2026 18:02:23 +0000</pubDate>
-    </item>
-    <item>
-      <title>日経平均は大幅続伸、５万８０００円台を回復＝２７日大引け</title>
-      <link>https://finance.yahoo.co.jp/news/detail/3b2eae14a571660d41950e8d79e8cde7f43b5005</link>
-      <guid isPermaLink="true">https://finance.yahoo.co.jp/news/detail/3b2eae14a571660d41950e8d79e8cde7f43b5005</guid>
-      <description>【ウエルスアドバイザー】27日の東京株式市場で日経平均は大幅続伸し、5万8000円台を回復して取引を終えた。</description>
-      <pubDate>Sat, 28 Nov 2026 12:02:11 +0000</pubDate>
-    </item>
-    <item>
-      <title>日経平均6万円台へ攻防、来週は植田日銀会見・フアンCEO証言・米雇用統計の三重奏</title>
-      <link>https://finance.biggo.jp/news/a1b2894f-fce8-4195-b6ab-96c967030ed2</link>
-      <guid isPermaLink="true">https://finance.biggo.jp/news/a1b2894f-fce8-4195-b6ab-96c967030ed2</guid>
-      <description>【BigGo ファイナンス】来週は植田日銀総裁の会見、エヌビディアCEOの議会証言、米雇用統計が重なり、日経平均は6万円台を巡る攻防となる見通し。</description>
-      <pubDate>Sat, 28 Nov 2026 12:02:11 +0000</pubDate>
-    </item>
-    <item>
-      <title>NY市場動向（取引終了）：ダウ591.99ドル高</title>
-      <link>https://zai.diamond.jp/articles/-/499842</link>
-      <guid isPermaLink="true">https://zai.diamond.jp/articles/-/499842</guid>
-      <description>【ダイヤモンド・ZAi】NY市場は大幅上昇し、ダウ平均は591.99ドル高で取引を終えた。</description>
-      <pubDate>Sat, 28 Nov 2026 06:02:06 +0000</pubDate>
-    </item>
-    <item>
-      <title>欧州株高でリスク選好地合い継続、ドル円は一時159円台半ば超え＝ロンドン為替概況</title>
-      <link>https://fx.minkabu.jp/news/385624</link>
-      <guid isPermaLink="true">https://fx.minkabu.jp/news/385624</guid>
-      <description>【みんかぶFX】ロンドン市場では欧州株高でリスク選好が続き、ドル円が一時159円台半ばを超えた。</description>
-      <pubDate>Sat, 28 Nov 2026 06:02:06 +0000</pubDate>
     </item>
   </channel>
 </rss>

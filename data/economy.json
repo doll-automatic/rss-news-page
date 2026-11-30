@@ -8,6 +8,22 @@
     "fetched_at": "2026-11-30T06:02:05.259907+00:00"
   },
   {
+    "title": "東京為替：ドル・円は159円66銭まで上昇、日経平均は大幅高",
+    "link": "https://jp.investing.com/news/forex-news/article-1772708",
+    "description": "30日の東京外為市場でドル・円は159円66銭まで上昇した。",
+    "source": "Fisco/Investing.com",
+    "published": "2026-11-30T12:00:00+09:00",
+    "fetched_at": "2026-11-30T12:02:29.913689+00:00"
+  },
+  {
+    "title": "日経平均900円超急騰で5万9000円台回復、植田総裁の円安発言と新NISA勢の心得",
+    "link": "https://8and.jp/2026/11/30/%E6%97%A5%E7%B5%8C%E5%B9%B3%E5%9D%87900%E5%86%86%E8%B6%85%E6%80%A5%E9%A8%B0%E3%81%A75%E4%B8%879000%E5%86%86%E5%8F%B0%E5%9B%9E%E5%BE%A9%E3%80%81%E6%A4%8D%E7%94%B0%E7%B7%8F%E8%A3%81%E3%81%AE%E5%86%86/",
+    "description": "日経平均が900円超急騰し5万9000円台を回復。植田日銀総裁の円安に関する発言も注目された。",
+    "source": "8and",
+    "published": "2026-11-30T12:00:00+09:00",
+    "fetched_at": "2026-11-30T12:02:29.913689+00:00"
+  },
+  {
     "title": "東証前引け 日経平均は続伸 AI半導体に買い、日銀利上げ観測が上値抑制",
     "link": "https://www.nikkei.com/article/DGXZQOFL301MZ0Q6A131C2000000/",
     "description": "30日午前の東京株式市場で日経平均は続伸。米AI関連株高を受け半導体株が上昇した一方、日銀の12月利上げ観測が上値を抑えた。",
@@ -70,37 +86,5 @@
     "source": "時事通信",
     "published": null,
     "fetched_at": "2026-11-28T18:02:23.953801+00:00"
-  },
-  {
-    "title": "日経平均は大幅続伸、５万８０００円台を回復＝２７日大引け",
-    "link": "https://finance.yahoo.co.jp/news/detail/3b2eae14a571660d41950e8d79e8cde7f43b5005",
-    "description": "27日の東京株式市場で日経平均は大幅続伸し、5万8000円台を回復して取引を終えた。",
-    "source": "ウエルスアドバイザー",
-    "published": null,
-    "fetched_at": "2026-11-28T12:02:11.628644+00:00"
-  },
-  {
-    "title": "日経平均6万円台へ攻防、来週は植田日銀会見・フアンCEO証言・米雇用統計の三重奏",
-    "link": "https://finance.biggo.jp/news/a1b2894f-fce8-4195-b6ab-96c967030ed2",
-    "description": "来週は植田日銀総裁の会見、エヌビディアCEOの議会証言、米雇用統計が重なり、日経平均は6万円台を巡る攻防となる見通し。",
-    "source": "BigGo ファイナンス",
-    "published": null,
-    "fetched_at": "2026-11-28T12:02:11.628644+00:00"
-  },
-  {
-    "title": "NY市場動向（取引終了）：ダウ591.99ドル高",
-    "link": "https://zai.diamond.jp/articles/-/499842",
-    "description": "NY市場は大幅上昇し、ダウ平均は591.99ドル高で取引を終えた。",
-    "source": "ダイヤモンド・ZAi",
-    "published": null,
-    "fetched_at": "2026-11-28T06:02:06.166539+00:00"
-  },
-  {
-    "title": "欧州株高でリスク選好地合い継続、ドル円は一時159円台半ば超え＝ロンドン為替概況",
-    "link": "https://fx.minkabu.jp/news/385624",
-    "description": "ロンドン市場では欧州株高でリスク選好が続き、ドル円が一時159円台半ばを超えた。",
-    "source": "みんかぶFX",
-    "published": null,
-    "fetched_at": "2026-11-28T06:02:06.166539+00:00"
   }
 ]
