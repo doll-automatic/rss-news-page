@@ -5,7 +5,28 @@
     <link>https://raw.githubusercontent.com/doll-automatic/rss-news-page/main/feeds/tech.xml</link>
     <description>Claude が Web 検索で収集したニュース（生成AI、AI企業・サービスの発表、IT業界、スマートフォン・ガジェット、半導体）</description>
     <language>ja</language>
-    <lastBuildDate>Tue, 01 Dec 2026 12:02:39 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 18:02:31 +0000</lastBuildDate>
+    <item>
+      <title>AI向けGPU基板の増産に1715億円、イビデンが岐阜県の大野事業場に追加投資</title>
+      <link>https://news.mynavi.jp/techplus/article/20261201-5448241</link>
+      <guid isPermaLink="true">https://news.mynavi.jp/techplus/article/20261201-5448241</guid>
+      <description>【マイナビニュース】イビデンはGPU向けICパッケージ基板の増産のため、大野事業場に約1715億円を追加投資する。</description>
+      <pubDate>Tue, 01 Dec 2026 18:02:31 +0000</pubDate>
+    </item>
+    <item>
+      <title>アイシン　省エネＡＩ半導体を開発　東北大と協力、電力半減</title>
+      <link>https://www.chukei-news.co.jp/news/2026/12/01/OK0002612010101_01/</link>
+      <guid isPermaLink="true">https://www.chukei-news.co.jp/news/2026/12/01/OK0002612010101_01/</guid>
+      <description>【中部経済新聞】アイシンが東北大と省エネAI半導体を開発し、自動車の検知機能に採用する。</description>
+      <pubDate>Tue, 01 Dec 2026 18:02:31 +0000</pubDate>
+    </item>
+    <item>
+      <title>クアルコム、日本でロボット開発拠点始動 フィジカルAI支援</title>
+      <link>https://www.nikkei.com/article/DGXZQOUC0148H0R01C26A2000000/</link>
+      <guid isPermaLink="true">https://www.nikkei.com/article/DGXZQOUC0148H0R01C26A2000000/</guid>
+      <description>【日本経済新聞】米クアルコムが日本でロボット開発拠点を始動し、フィジカルAIを支援する。</description>
+      <pubDate>Tue, 01 Dec 2026 18:02:31 +0000</pubDate>
+    </item>
     <item>
       <title>イビデン、AI半導体部品で2兆円投資構想 岐阜県内に工場用地取得</title>
       <link>https://nikkei.com/article/DGXZQOFD302D90Q6A131C2000000</link>
