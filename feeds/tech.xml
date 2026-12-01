@@ -5,13 +5,20 @@
     <link>https://raw.githubusercontent.com/doll-automatic/rss-news-page/main/feeds/tech.xml</link>
     <description>Claude が Web 検索で収集したニュース（生成AI、AI企業・サービスの発表、IT業界、スマートフォン・ガジェット、半導体）</description>
     <language>ja</language>
-    <lastBuildDate>Tue, 01 Dec 2026 00:01:56 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 06:02:29 +0000</lastBuildDate>
     <item>
       <title>エヌビディア、AI向け先端半導体の輸出管理を強化へ</title>
       <link>https://news.yahoo.co.jp/articles/39db24baae760dee8d79e43c1f7c89c5c32788ae</link>
       <guid isPermaLink="true">https://news.yahoo.co.jp/articles/39db24baae760dee8d79e43c1f7c89c5c32788ae</guid>
       <description>【テレビ朝日系（ANN）/Yahoo!ニュース】NVIDIAは不正転用防止のため、海外データセンター事業者に管理ソフト導入を義務付けると発表した。</description>
       <pubDate>Tue, 01 Dec 2026 00:01:56 +0000</pubDate>
+    </item>
+    <item>
+      <title>エヌビディアのフアンCEO、1日に米下院で非公開聴取―中国への半導体密輸疑惑で追及</title>
+      <link>https://www.zaikei.co.jp/article/20261201/879916.html</link>
+      <guid isPermaLink="true">https://www.zaikei.co.jp/article/20261201/879916.html</guid>
+      <description>【財経新聞】エヌビディアのフアンCEOが、中国への半導体密輸疑惑を巡り米下院で非公開聴取を受ける。3日には上院での公開証言も予定。</description>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>AIの性能向上を阻むのは計算能力だけではない、imec新CEOが語る半導体技術の課題</title>
@@ -61,13 +68,6 @@
       <guid isPermaLink="true">https://8and.jp/2026/11/26/ai%E3%81%AE%E5%AE%89%E5%85%A8%E5%AF%BE%E7%AD%96%E3%82%92%E6%80%A0%E3%82%8B%E4%BA%8B%E6%A5%AD%E8%80%85%E3%81%AB%E5%88%9D%E3%81%AE%E7%BD%B0%E5%89%87%E3%81%B8%E3%80%80%E6%94%BF%E5%BA%9C%E3%81%AEai/</guid>
       <description>【8and】政府はAI法改正案を2027年の通常国会に提出する方針で、安全対策を怠る事業者への罰則を初めて設ける。</description>
       <pubDate>Sun, 29 Nov 2026 12:02:21 +0000</pubDate>
-    </item>
-    <item>
-      <title>OpenAIがAppleに反訴、iCloudで「罠」を仕掛けたと主張。サプライヤーへの圧力も指摘</title>
-      <link>https://joho-todai.com/openai-countersues-apple-icloud-trap-allegations/</link>
-      <guid isPermaLink="true">https://joho-todai.com/openai-countersues-apple-icloud-trap-allegations/</guid>
-      <description>【情報大学】OpenAIは営業秘密の窃取やサプライヤーへの圧力を主張する反訴を提出。Appleは反訴を批判している。</description>
-      <pubDate>Sun, 29 Nov 2026 00:02:33 +0000</pubDate>
     </item>
   </channel>
 </rss>

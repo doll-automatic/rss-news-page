@@ -8,6 +8,14 @@
     "fetched_at": "2026-12-01T00:01:56.698263+00:00"
   },
   {
+    "title": "エヌビディアのフアンCEO、1日に米下院で非公開聴取―中国への半導体密輸疑惑で追及",
+    "link": "https://www.zaikei.co.jp/article/20261201/879916.html",
+    "description": "エヌビディアのフアンCEOが、中国への半導体密輸疑惑を巡り米下院で非公開聴取を受ける。3日には上院での公開証言も予定。",
+    "source": "財経新聞",
+    "published": "2026-12-01T09:00:00+09:00",
+    "fetched_at": "2026-12-01T06:02:29.983097+00:00"
+  },
+  {
     "title": "AIの性能向上を阻むのは計算能力だけではない、imec新CEOが語る半導体技術の課題",
     "link": "https://news.mynavi.jp/techplus/article/20261201-5447957",
     "description": "imecの新CEOがAIの性能向上に向けた半導体技術の課題を語った。",
@@ -62,13 +70,5 @@
     "source": "8and",
     "published": null,
     "fetched_at": "2026-11-29T12:02:21.831547+00:00"
-  },
-  {
-    "title": "OpenAIがAppleに反訴、iCloudで「罠」を仕掛けたと主張。サプライヤーへの圧力も指摘",
-    "link": "https://joho-todai.com/openai-countersues-apple-icloud-trap-allegations/",
-    "description": "OpenAIは営業秘密の窃取やサプライヤーへの圧力を主張する反訴を提出。Appleは反訴を批判している。",
-    "source": "情報大学",
-    "published": null,
-    "fetched_at": "2026-11-29T00:02:33.859694+00:00"
   }
 ]

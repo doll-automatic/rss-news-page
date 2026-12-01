@@ -5,7 +5,14 @@
     <link>https://raw.githubusercontent.com/doll-automatic/rss-news-page/main/feeds/economy.xml</link>
     <description>Claude が Web 検索で収集したニュース（日本経済、日経平均・株式市場、為替（円相場）、日銀・金融政策、企業決算）</description>
     <language>ja</language>
-    <lastBuildDate>Tue, 01 Dec 2026 00:01:56 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 06:02:29 +0000</lastBuildDate>
+    <item>
+      <title>日経平均は373円高、米エヌビディアのフアンCEOの議会証言などに関心</title>
+      <link>https://www.zaikei.co.jp/article/20261201/879949.html</link>
+      <guid isPermaLink="true">https://www.zaikei.co.jp/article/20261201/879949.html</guid>
+      <description>【財経新聞】12月1日午後の日経平均は373円高。エヌビディアのフアンCEOの議会証言が注目材料となった。</description>
+      <pubDate>Tue, 01 Dec 2026 06:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>【今日のドル円】月末フィキシングと米指標上振れで159.79円へ続伸、「160円の壁」に注目</title>
       <link>https://www.gaitame.com/media/entry/2026/12/01/071342</link>
@@ -19,6 +26,13 @@
       <guid isPermaLink="true">https://fx.minkabu.jp/news/385795</guid>
       <description>【みんかぶ】植田総裁の発言を受け日銀の追加利上げ観測が強まり、円相場を支えた。</description>
       <pubDate>Mon, 30 Nov 2026 19:56:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>日銀総裁、利上げ判断は「12月含め毎会合で」 株安に警戒感薄く</title>
+      <link>https://www.nikkei.com/article/DGXZQOFL3022F0Q6A131C2000000/</link>
+      <guid isPermaLink="true">https://www.nikkei.com/article/DGXZQOFL3022F0Q6A131C2000000/</guid>
+      <description>【日本経済新聞】植田総裁は講演で、追加利上げの判断を12月会合を含め毎回行う考えを示した。株安への警戒感は薄いとされる。</description>
+      <pubDate>Mon, 30 Nov 2026 11:00:00 +0000</pubDate>
     </item>
     <item>
       <title>東証大引け 日経平均、6万円台を回復 AI半導体に買い</title>
