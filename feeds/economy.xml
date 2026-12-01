@@ -5,7 +5,28 @@
     <link>https://raw.githubusercontent.com/doll-automatic/rss-news-page/main/feeds/economy.xml</link>
     <description>Claude が Web 検索で収集したニュース（日本経済、日経平均・株式市場、為替（円相場）、日銀・金融政策、企業決算）</description>
     <language>ja</language>
-    <lastBuildDate>Mon, 30 Nov 2026 18:02:27 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 00:01:56 +0000</lastBuildDate>
+    <item>
+      <title>【今日のドル円】月末フィキシングと米指標上振れで159.79円へ続伸、「160円の壁」に注目</title>
+      <link>https://www.gaitame.com/media/entry/2026/12/01/071342</link>
+      <guid isPermaLink="true">https://www.gaitame.com/media/entry/2026/12/01/071342</guid>
+      <description>【外為どっとコム】ドル円は159円台後半まで上昇し、160円の大台と介入警戒が焦点。</description>
+      <pubDate>Mon, 30 Nov 2026 22:13:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>日銀の追加利上げ期待が円の支援材料 政策金利は2％まで上昇との見方も</title>
+      <link>https://fx.minkabu.jp/news/385795</link>
+      <guid isPermaLink="true">https://fx.minkabu.jp/news/385795</guid>
+      <description>【みんかぶ】植田総裁の発言を受け日銀の追加利上げ観測が強まり、円相場を支えた。</description>
+      <pubDate>Mon, 30 Nov 2026 19:56:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>東証大引け 日経平均、6万円台を回復 AI半導体に買い</title>
+      <link>https://www.nikkei.com/article/DGXZQOFL3008W0Q6A131C2000000/</link>
+      <guid isPermaLink="true">https://www.nikkei.com/article/DGXZQOFL3008W0Q6A131C2000000/</guid>
+      <description>【日本経済新聞】30日の日経平均は3日続伸し6万円台を回復。AI・半導体株の買いが主因。</description>
+      <pubDate>Mon, 30 Nov 2026 06:30:00 +0000</pubDate>
+    </item>
     <item>
       <title>午後3時のドルは159円半ばで膠着、日銀総裁発言は想定内 株高で底堅さも</title>
       <link>https://news.infoseek.co.jp/article/30reutersJAPAN_KBN3X50K6/</link>

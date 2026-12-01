@@ -1,5 +1,29 @@
 [
   {
+    "title": "エヌビディア、AI向け先端半導体の輸出管理を強化へ",
+    "link": "https://news.yahoo.co.jp/articles/39db24baae760dee8d79e43c1f7c89c5c32788ae",
+    "description": "NVIDIAは不正転用防止のため、海外データセンター事業者に管理ソフト導入を義務付けると発表した。",
+    "source": "テレビ朝日系（ANN）/Yahoo!ニュース",
+    "published": null,
+    "fetched_at": "2026-12-01T00:01:56.698263+00:00"
+  },
+  {
+    "title": "AIの性能向上を阻むのは計算能力だけではない、imec新CEOが語る半導体技術の課題",
+    "link": "https://news.mynavi.jp/techplus/article/20261201-5447957",
+    "description": "imecの新CEOがAIの性能向上に向けた半導体技術の課題を語った。",
+    "source": "マイナビニュース",
+    "published": "2026-12-01T08:00:00+09:00",
+    "fetched_at": "2026-12-01T00:01:56.698263+00:00"
+  },
+  {
+    "title": "NVIDIA製AIチップはどのように中国に密輸されているのか、4件の事件から実態が浮かび上がる",
+    "link": "https://gigazine.net/news/20261130-doj-case-trace-nvidia-chip",
+    "description": "米司法省が公表した4件の事件から、NVIDIA製AIチップの中国への密輸の実態を分析した記事。",
+    "source": "GIGAZINE",
+    "published": "2026-11-30T12:00:00+09:00",
+    "fetched_at": "2026-12-01T00:01:56.698263+00:00"
+  },
+  {
     "title": "トランプ氏、Nvidiaの新型AIチップ2種公開を予告「Blackwellは旧式になる」",
     "link": "https://finance.biggo.jp/news/81ba42f3-4375-4f2b-a940-b60697861cb0",
     "description": "トランプ米大統領が、Nvidiaが近くBlackwellを旧式にする新型AIチップ2種を公開すると予告した。製品名や時期は未発表で、フアンCEOは12月に議会へ出席予定。",
@@ -46,13 +70,5 @@
     "source": "情報大学",
     "published": null,
     "fetched_at": "2026-11-29T00:02:33.859694+00:00"
-  },
-  {
-    "title": "Hy3D 3.6 - Tencentの3D生成AI、画像から最大200万面・8Kテクスチャ対応のAPI",
-    "link": "https://tech-noisy.com/2026/11/29/hy3d-3-6-release/",
-    "description": "Tencentが最新世代の3D大規模モデル「Hy3D 3.6」を発表。画像から最大200万面・8Kテクスチャに対応するAPIを提供する。",
-    "source": "tech-noisy",
-    "published": "2026-11-29T09:00:00+09:00",
-    "fetched_at": "2026-11-29T06:01:52.044337+00:00"
   }
 ]
