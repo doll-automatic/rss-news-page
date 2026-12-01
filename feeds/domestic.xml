@@ -5,7 +5,14 @@
     <link>https://raw.githubusercontent.com/doll-automatic/rss-news-page/main/feeds/domestic.xml</link>
     <description>Claude が Web 検索で収集したニュース（国内の政治・行政、社会、事件・事故、災害・天気の大きなニュース）</description>
     <language>ja</language>
-    <lastBuildDate>Tue, 01 Dec 2026 06:02:29 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 12:02:39 +0000</lastBuildDate>
+    <item>
+      <title>比例定数31減法案、衆院通過 自維国、3党で反発押し切る</title>
+      <link>https://news.yahoo.co.jp/articles/61125e6c76ac91e7eabd95eb75fc181bb53e8d37</link>
+      <guid isPermaLink="true">https://news.yahoo.co.jp/articles/61125e6c76ac91e7eabd95eb75fc181bb53e8d37</guid>
+      <description>【共同通信】比例代表の定数を31削減する法案が、自民・維新・国民民主の賛成多数で衆院を通過した。</description>
+      <pubDate>Tue, 01 Dec 2026 03:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>金正恩氏が専用列車で中国入りか 初の国賓、習近平氏と首脳会談へ</title>
       <link>https://373news.com/news/national/detail/2026120101000216/</link>
@@ -68,13 +75,6 @@
       <guid isPermaLink="true">https://www.jiji.com/jc/article?k=2026113000003&amp;g=soc&amp;m=rss</guid>
       <description>【時事ドットコム】秋篠宮さまが61歳の誕生日を迎え、改正皇室典範について宮内庁に丁寧な運用を求めた。公務の縮小にも言及した。</description>
       <pubDate>Sun, 29 Nov 2026 15:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>東京・三軒茶屋駅 “肩ぶつかり”口論に 男性を殴り死亡させたか 32歳の男を逮捕</title>
-      <link>https://news.yahoo.co.jp/articles/95d27cccd2687f333b22e071f55305539578c6be</link>
-      <guid isPermaLink="true">https://news.yahoo.co.jp/articles/95d27cccd2687f333b22e071f55305539578c6be</guid>
-      <description>【テレビ朝日系（ANN）】28日深夜、三軒茶屋駅近くで男性が殴られ死亡。肩がぶつかり口論になったとみられ、29日に32歳の男が傷害致死容疑で逮捕された。</description>
-      <pubDate>Sun, 29 Nov 2026 12:02:21 +0000</pubDate>
     </item>
   </channel>
 </rss>

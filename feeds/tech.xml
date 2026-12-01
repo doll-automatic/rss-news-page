@@ -5,7 +5,14 @@
     <link>https://raw.githubusercontent.com/doll-automatic/rss-news-page/main/feeds/tech.xml</link>
     <description>Claude が Web 検索で収集したニュース（生成AI、AI企業・サービスの発表、IT業界、スマートフォン・ガジェット、半導体）</description>
     <language>ja</language>
-    <lastBuildDate>Tue, 01 Dec 2026 06:02:29 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 12:02:39 +0000</lastBuildDate>
+    <item>
+      <title>イビデン、AI半導体部品で2兆円投資構想 岐阜県内に工場用地取得</title>
+      <link>https://nikkei.com/article/DGXZQOFD302D90Q6A131C2000000</link>
+      <guid isPermaLink="true">https://nikkei.com/article/DGXZQOFD302D90Q6A131C2000000</guid>
+      <description>【日本経済新聞】イビデンがAI半導体向け部品の増産へ、岐阜県内に新工場用地を取得し2兆円規模の投資構想を示した。</description>
+      <pubDate>Tue, 01 Dec 2026 12:02:39 +0000</pubDate>
+    </item>
     <item>
       <title>エヌビディア、AI向け先端半導体の輸出管理を強化へ</title>
       <link>https://news.yahoo.co.jp/articles/39db24baae760dee8d79e43c1f7c89c5c32788ae</link>
@@ -54,20 +61,6 @@
       <guid isPermaLink="true">https://zaikei.co.jp/article/20261130/879655.html</guid>
       <description>【財経新聞】27日の米国市場で半導体株が大きく上昇したことを受け、30日の東京市場では半導体・AI関連株の買い戻しが見込まれると伝えた。</description>
       <pubDate>Sun, 29 Nov 2026 23:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>AI開発、安全対策不備なら立ち入り検査 海外勢も対象の法改正案</title>
-      <link>https://www.nikkei.com/article/DGXZQOUA267DC0W6A121C2000000/</link>
-      <guid isPermaLink="true">https://www.nikkei.com/article/DGXZQOUA267DC0W6A121C2000000/</guid>
-      <description>【日本経済新聞】政府はAI法改正案で、高性能AI事業者に安全対策と事故報告を義務づけ、不備があれば立ち入り検査を行う方針。海外企業も対象となる。</description>
-      <pubDate>Sun, 29 Nov 2026 12:02:21 +0000</pubDate>
-    </item>
-    <item>
-      <title>AIの安全対策を怠る事業者に初の罰則へ 政府のAI法改正案、2027年の通常国会に提出の方針</title>
-      <link>https://8and.jp/2026/11/26/ai%E3%81%AE%E5%AE%89%E5%85%A8%E5%AF%BE%E7%AD%96%E3%82%92%E6%80%A0%E3%82%8B%E4%BA%8B%E6%A5%AD%E8%80%85%E3%81%AB%E5%88%9D%E3%81%AE%E7%BD%B0%E5%89%87%E3%81%B8%E3%80%80%E6%94%BF%E5%BA%9C%E3%81%AEai/</link>
-      <guid isPermaLink="true">https://8and.jp/2026/11/26/ai%E3%81%AE%E5%AE%89%E5%85%A8%E5%AF%BE%E7%AD%96%E3%82%92%E6%80%A0%E3%82%8B%E4%BA%8B%E6%A5%AD%E8%80%85%E3%81%AB%E5%88%9D%E3%81%AE%E7%BD%B0%E5%89%87%E3%81%B8%E3%80%80%E6%94%BF%E5%BA%9C%E3%81%AEai/</guid>
-      <description>【8and】政府はAI法改正案を2027年の通常国会に提出する方針で、安全対策を怠る事業者への罰則を初めて設ける。</description>
-      <pubDate>Sun, 29 Nov 2026 12:02:21 +0000</pubDate>
     </item>
   </channel>
 </rss>
