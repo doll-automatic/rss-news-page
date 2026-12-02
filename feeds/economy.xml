@@ -5,7 +5,21 @@
     <link>https://raw.githubusercontent.com/doll-automatic/rss-news-page/main/feeds/economy.xml</link>
     <description>Claude が Web 検索で収集したニュース（日本経済、日経平均・株式市場、為替（円相場）、日銀・金融政策、企業決算）</description>
     <language>ja</language>
-    <lastBuildDate>Wed, 02 Dec 2026 06:02:19 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 12:02:34 +0000</lastBuildDate>
+    <item>
+      <title>日経平均は393円高、金利上昇が重しに</title>
+      <link>https://jp.investing.com/news/forex-news/article-1775926</link>
+      <guid isPermaLink="true">https://jp.investing.com/news/forex-news/article-1775926</guid>
+      <description>【Investing.com（Fisco）】日経平均の動向を伝える市況記事。金利上昇が重しとなった。</description>
+      <pubDate>Wed, 02 Dec 2026 12:02:34 +0000</pubDate>
+    </item>
+    <item>
+      <title>日経平均大引け：前日比276.88円高の60632.73円</title>
+      <link>https://zai.diamond.jp/articles/-/500062</link>
+      <guid isPermaLink="true">https://zai.diamond.jp/articles/-/500062</guid>
+      <description>【ザイFX!】2日の日経平均は5日続伸し、終値は60632円73銭。米AI・半導体株高が追い風となったが、後場に上げ幅を縮めた。</description>
+      <pubDate>Wed, 02 Dec 2026 07:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>日経平均は713円高、寄り後は上げ幅拡大</title>
       <link>https://jp.investing.com/news/forex-news/article-1775784</link>
@@ -26,6 +40,13 @@
       <guid isPermaLink="true">https://www.oanda.jp/lab-education/market_news/20261202_usdjpy_160_intervention/</guid>
       <description>【OANDA証券】米雇用関連指標の強さで米金利が上昇し、ドル円は160円台後半へ。介入警戒が強まっている。</description>
       <pubDate>Wed, 02 Dec 2026 06:02:19 +0000</pubDate>
+    </item>
+    <item>
+      <title>日経平均、一時1100円超上昇…6万1400円台で推移</title>
+      <link>https://news.infoseek.co.jp/article/yomiuri_20261202_gyt1t00070/</link>
+      <guid isPermaLink="true">https://news.infoseek.co.jp/article/yomiuri_20261202_gyt1t00070/</guid>
+      <description>【読売新聞（Infoseek）】日経平均株価が一時1100円超上昇し、6万1400円台で推移した。</description>
+      <pubDate>Wed, 02 Dec 2026 02:00:00 +0000</pubDate>
     </item>
     <item>
       <title>【見通し】今日の株式見通し=堅調か 米国ではエヌビディアなどAI関連が大幅高</title>
@@ -103,20 +124,6 @@
       <guid isPermaLink="true">https://fx.minkabu.jp/news/385795</guid>
       <description>【みんかぶ】植田総裁の発言を受け日銀の追加利上げ観測が強まり、円相場を支えた。</description>
       <pubDate>Mon, 30 Nov 2026 19:56:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>日銀総裁、利上げ判断は「12月含め毎会合で」 株安に警戒感薄く</title>
-      <link>https://www.nikkei.com/article/DGXZQOFL3022F0Q6A131C2000000/</link>
-      <guid isPermaLink="true">https://www.nikkei.com/article/DGXZQOFL3022F0Q6A131C2000000/</guid>
-      <description>【日本経済新聞】植田総裁は講演で、追加利上げの判断を12月会合を含め毎回行う考えを示した。株安への警戒感は薄いとされる。</description>
-      <pubDate>Mon, 30 Nov 2026 11:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>東証大引け 日経平均、6万円台を回復 AI半導体に買い</title>
-      <link>https://www.nikkei.com/article/DGXZQOFL3008W0Q6A131C2000000/</link>
-      <guid isPermaLink="true">https://www.nikkei.com/article/DGXZQOFL3008W0Q6A131C2000000/</guid>
-      <description>【日本経済新聞】30日の日経平均は3日続伸し6万円台を回復。AI・半導体株の買いが主因。</description>
-      <pubDate>Mon, 30 Nov 2026 06:30:00 +0000</pubDate>
     </item>
   </channel>
 </rss>

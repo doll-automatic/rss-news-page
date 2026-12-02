@@ -1,5 +1,21 @@
 [
   {
+    "title": "日経平均は393円高、金利上昇が重しに",
+    "link": "https://jp.investing.com/news/forex-news/article-1775926",
+    "description": "日経平均の動向を伝える市況記事。金利上昇が重しとなった。",
+    "source": "Investing.com（Fisco）",
+    "published": null,
+    "fetched_at": "2026-12-02T12:02:34.204576+00:00"
+  },
+  {
+    "title": "日経平均大引け：前日比276.88円高の60632.73円",
+    "link": "https://zai.diamond.jp/articles/-/500062",
+    "description": "2日の日経平均は5日続伸し、終値は60632円73銭。米AI・半導体株高が追い風となったが、後場に上げ幅を縮めた。",
+    "source": "ザイFX!",
+    "published": "2026-12-02T16:00:00+09:00",
+    "fetched_at": "2026-12-02T12:02:34.204576+00:00"
+  },
+  {
     "title": "日経平均は713円高、寄り後は上げ幅拡大",
     "link": "https://jp.investing.com/news/forex-news/article-1775784",
     "description": "2日の日経平均は米国でのAI関連株高を受けて大幅高で推移した。",
@@ -22,6 +38,14 @@
     "source": "OANDA証券",
     "published": null,
     "fetched_at": "2026-12-02T06:02:19.358703+00:00"
+  },
+  {
+    "title": "日経平均、一時1100円超上昇…6万1400円台で推移",
+    "link": "https://news.infoseek.co.jp/article/yomiuri_20261202_gyt1t00070/",
+    "description": "日経平均株価が一時1100円超上昇し、6万1400円台で推移した。",
+    "source": "読売新聞（Infoseek）",
+    "published": "2026-12-02T11:00:00+09:00",
+    "fetched_at": "2026-12-02T12:02:34.204576+00:00"
   },
   {
     "title": "【見通し】今日の株式見通し=堅調か 米国ではエヌビディアなどAI関連が大幅高",
@@ -109,22 +133,6 @@
     "description": "植田総裁の発言を受け日銀の追加利上げ観測が強まり、円相場を支えた。",
     "source": "みんかぶ",
     "published": "2026-12-01T04:56:00+09:00",
-    "fetched_at": "2026-12-01T00:01:56.698263+00:00"
-  },
-  {
-    "title": "日銀総裁、利上げ判断は「12月含め毎会合で」 株安に警戒感薄く",
-    "link": "https://www.nikkei.com/article/DGXZQOFL3022F0Q6A131C2000000/",
-    "description": "植田総裁は講演で、追加利上げの判断を12月会合を含め毎回行う考えを示した。株安への警戒感は薄いとされる。",
-    "source": "日本経済新聞",
-    "published": "2026-11-30T20:00:00+09:00",
-    "fetched_at": "2026-12-01T06:02:29.983097+00:00"
-  },
-  {
-    "title": "東証大引け 日経平均、6万円台を回復 AI半導体に買い",
-    "link": "https://www.nikkei.com/article/DGXZQOFL3008W0Q6A131C2000000/",
-    "description": "30日の日経平均は3日続伸し6万円台を回復。AI・半導体株の買いが主因。",
-    "source": "日本経済新聞",
-    "published": "2026-11-30T15:30:00+09:00",
     "fetched_at": "2026-12-01T00:01:56.698263+00:00"
   }
 ]
