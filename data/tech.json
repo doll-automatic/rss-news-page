@@ -1,5 +1,21 @@
 [
   {
+    "title": "カナダ政府、AI使用した攻撃受け一部公共サービス停止の可能性を警告",
+    "link": "https://www.techno-edge.net/article/2026/12/02/5868.html",
+    "description": "カナダ政府は複数省庁のネットワークでAIツールを使った攻撃者による不正アクセスを検知し、一部公共サービスを停止する可能性を示した。",
+    "source": "TechnoEdge",
+    "published": null,
+    "fetched_at": "2026-12-02T06:02:19.358703+00:00"
+  },
+  {
+    "title": "ニュース検定など9試験の申込システムに不正アクセス、約121万件でID・パスワード改ざん",
+    "link": "https://www.techno-edge.net/article/2026/12/02/5878.html",
+    "description": "試験運営のCBTSが、9試験の申込システムで第三者によるID・パスワード改ざんがあったと公表。ニュース検定では約53万件でマイページも閲覧された。",
+    "source": "TechnoEdge",
+    "published": null,
+    "fetched_at": "2026-12-02T06:02:19.358703+00:00"
+  },
+  {
     "title": "AI向けGPU基板の増産に1715億円、イビデンが岐阜県の大野事業場に追加投資",
     "link": "https://news.mynavi.jp/techplus/article/20261201-5448241",
     "description": "イビデンはGPU向けICパッケージ基板の増産のため、大野事業場に約1715億円を追加投資する。",
@@ -61,14 +77,6 @@
     "description": "imecの新CEOがAIの性能向上に向けた半導体技術の課題を語った。",
     "source": "マイナビニュース",
     "published": "2026-12-01T08:00:00+09:00",
-    "fetched_at": "2026-12-01T00:01:56.698263+00:00"
-  },
-  {
-    "title": "NVIDIA製AIチップはどのように中国に密輸されているのか、4件の事件から実態が浮かび上がる",
-    "link": "https://gigazine.net/news/20261130-doj-case-trace-nvidia-chip",
-    "description": "米司法省が公表した4件の事件から、NVIDIA製AIチップの中国への密輸の実態を分析した記事。",
-    "source": "GIGAZINE",
-    "published": "2026-11-30T12:00:00+09:00",
     "fetched_at": "2026-12-01T00:01:56.698263+00:00"
   }
 ]

@@ -1,5 +1,29 @@
 [
   {
+    "title": "日経平均は713円高、寄り後は上げ幅拡大",
+    "link": "https://jp.investing.com/news/forex-news/article-1775784",
+    "description": "2日の日経平均は米国でのAI関連株高を受けて大幅高で推移した。",
+    "source": "Investing.com",
+    "published": null,
+    "fetched_at": "2026-12-02T06:02:19.358703+00:00"
+  },
+  {
+    "title": "日経平均は258円高、米経済指標や企業決算に関心",
+    "link": "https://www.zaikei.co.jp/article/20261202/880199.html",
+    "description": "日経平均は午後に伸び悩み、米経済指標や企業決算に関心が向かった。",
+    "source": "財経新聞",
+    "published": null,
+    "fetched_at": "2026-12-02T06:02:19.358703+00:00"
+  },
+  {
+    "title": "ドル円が約4か月ぶりの160円台後半、為替介入はあるか",
+    "link": "https://www.oanda.jp/lab-education/market_news/20261202_usdjpy_160_intervention/",
+    "description": "米雇用関連指標の強さで米金利が上昇し、ドル円は160円台後半へ。介入警戒が強まっている。",
+    "source": "OANDA証券",
+    "published": null,
+    "fetched_at": "2026-12-02T06:02:19.358703+00:00"
+  },
+  {
     "title": "【見通し】今日の株式見通し=堅調か 米国ではエヌビディアなどAI関連が大幅高",
     "link": "https://www.gaitame.com/media/entry/2026/12/02/081817",
     "description": "米国株はAI関連株が相場を押し上げ、東京株式市場も堅調な始まりが見込まれる。",
@@ -102,53 +126,5 @@
     "source": "日本経済新聞",
     "published": "2026-11-30T15:30:00+09:00",
     "fetched_at": "2026-12-01T00:01:56.698263+00:00"
-  },
-  {
-    "title": "午後3時のドルは159円半ばで膠着、日銀総裁発言は想定内 株高で底堅さも",
-    "link": "https://news.infoseek.co.jp/article/30reutersJAPAN_KBN3X50K6/",
-    "description": "午後3時のドル円は159円半ばで膠着。日銀総裁発言は想定内と受け止められ、株高で円は底堅さも見せた。",
-    "source": "ロイター/Infoseek",
-    "published": "2026-11-30T15:00:00+09:00",
-    "fetched_at": "2026-11-30T18:02:27.945096+00:00"
-  },
-  {
-    "title": "外為12時 円相場、下落 159円台半ば 日米株高で 対ユーロは上昇",
-    "link": "https://nikkei.com/article/DGXZQOFL302HR0Q6A131C2000000",
-    "description": "30日正午の円相場は1ドル=159円台半ばで、日米株高によるリスク選好から小幅に円安・ドル高となった。",
-    "source": "日本経済新聞",
-    "published": "2026-11-30T12:00:00+09:00",
-    "fetched_at": "2026-11-30T06:02:05.259907+00:00"
-  },
-  {
-    "title": "東京為替：ドル・円は159円66銭まで上昇、日経平均は大幅高",
-    "link": "https://jp.investing.com/news/forex-news/article-1772708",
-    "description": "30日の東京外為市場でドル・円は159円66銭まで上昇した。",
-    "source": "Fisco/Investing.com",
-    "published": "2026-11-30T12:00:00+09:00",
-    "fetched_at": "2026-11-30T12:02:29.913689+00:00"
-  },
-  {
-    "title": "日経平均900円超急騰で5万9000円台回復、植田総裁の円安発言と新NISA勢の心得",
-    "link": "https://8and.jp/2026/11/30/%E6%97%A5%E7%B5%8C%E5%B9%B3%E5%9D%87900%E5%86%86%E8%B6%85%E6%80%A5%E9%A8%B0%E3%81%A75%E4%B8%879000%E5%86%86%E5%8F%B0%E5%9B%9E%E5%BE%A9%E3%80%81%E6%A4%8D%E7%94%B0%E7%B7%8F%E8%A3%81%E3%81%AE%E5%86%86/",
-    "description": "日経平均が900円超急騰し5万9000円台を回復。植田日銀総裁の円安に関する発言も注目された。",
-    "source": "8and",
-    "published": "2026-11-30T12:00:00+09:00",
-    "fetched_at": "2026-11-30T12:02:29.913689+00:00"
-  },
-  {
-    "title": "東証前引け 日経平均は続伸 AI半導体に買い、日銀利上げ観測が上値抑制",
-    "link": "https://www.nikkei.com/article/DGXZQOFL301MZ0Q6A131C2000000/",
-    "description": "30日午前の東京株式市場で日経平均は続伸。米AI関連株高を受け半導体株が上昇した一方、日銀の12月利上げ観測が上値を抑えた。",
-    "source": "日本経済新聞",
-    "published": "2026-11-30T11:30:00+09:00",
-    "fetched_at": "2026-11-30T06:02:05.259907+00:00"
-  },
-  {
-    "title": "日経平均は大幅に３日続伸、ＡＩ半導体関連の見直しが指数押し上げ＝３０日前引け",
-    "link": "https://finance.yahoo.co.jp/news/detail/11ae5edbefcee3b87af05aff0c45b048b40a7b91",
-    "description": "30日前場の東京株式市場で日経平均は大幅に3日続伸。AI・半導体関連株の見直し買いが指数を押し上げた。",
-    "source": "Yahoo!ファイナンス",
-    "published": "2026-11-30T11:30:00+09:00",
-    "fetched_at": "2026-11-30T18:02:27.945096+00:00"
   }
 ]

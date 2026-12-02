@@ -5,7 +5,21 @@
     <link>https://raw.githubusercontent.com/doll-automatic/rss-news-page/main/feeds/domestic.xml</link>
     <description>Claude が Web 検索で収集したニュース（国内の政治・行政、社会、事件・事故、災害・天気の大きなニュース）</description>
     <language>ja</language>
-    <lastBuildDate>Wed, 02 Dec 2026 00:02:13 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 06:02:19 +0000</lastBuildDate>
+    <item>
+      <title>【速報】“ルフィ”グループトップの渡邉優樹被告に検察側が死刑求刑</title>
+      <link>https://news.ksb.co.jp/ann/article/17099426</link>
+      <guid isPermaLink="true">https://news.ksb.co.jp/ann/article/17099426</guid>
+      <description>【テレビ朝日系（ANN）】東京地裁で論告求刑公判が開かれ、検察側は渡邉優樹被告に死刑を求刑。判決は14日に言い渡される予定。</description>
+      <pubDate>Wed, 02 Dec 2026 06:02:19 +0000</pubDate>
+    </item>
+    <item>
+      <title>高市首相、芋煮写真を無断投稿 「広報スタッフ」が釈明</title>
+      <link>https://www.jiji.com/jc/article?k=2026120200521&amp;g=pol&amp;m=rss</link>
+      <guid isPermaLink="true">https://www.jiji.com/jc/article?k=2026120200521&amp;g=pol&amp;m=rss</guid>
+      <description>【時事ドットコム】首相公式Xへの芋煮写真の無断投稿について、広報スタッフが釈明した。</description>
+      <pubDate>Wed, 02 Dec 2026 06:02:19 +0000</pubDate>
+    </item>
     <item>
       <title>比例定数３１減法案、衆院通過 自維国、３党で反発押し切る</title>
       <link>https://373news.com/news/national/detail/2026120101000855/</link>
@@ -54,27 +68,6 @@
       <guid isPermaLink="true">https://www.jiji.com/jc/article?k=2026113000589&amp;g=soc&amp;m=rss</guid>
       <description>【時事ドットコム】8月の千葉豪雨で谷あいに発生した内水氾濫を、東京理科大講師が動画から解析した。</description>
       <pubDate>Mon, 30 Nov 2026 09:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>明日は西日本や東日本で暖かな12月スタートに 今日よりさらに気温上昇</title>
-      <link>https://news.infoseek.co.jp/article/weathernews_202611300131/</link>
-      <guid isPermaLink="true">https://news.infoseek.co.jp/article/weathernews_202611300131/</guid>
-      <description>【ウェザーニュース】12月1日は九州から関東で20℃前後まで気温が上がり、暖かな12月スタートとなる見込み。</description>
-      <pubDate>Mon, 30 Nov 2026 06:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>詐欺の疑いで逮捕の徳島・阿波市長が『辞職』 市議会が全会一致で同意 市長選は来年1月17日投開票で調整</title>
-      <link>https://news.yahoo.co.jp/articles/312ae013966d0d2a52a905f5475204d9f781c87c</link>
-      <guid isPermaLink="true">https://news.yahoo.co.jp/articles/312ae013966d0d2a52a905f5475204d9f781c87c</guid>
-      <description>【MBSニュース】阿波市議会は全会一致で市長の辞職に同意。市長選は来年1月17日投開票で調整されている。</description>
-      <pubDate>Mon, 30 Nov 2026 06:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>徳島県阿波市議会が逮捕の市長辞職に同意</title>
-      <link>https://www.sanin-chuo.co.jp/articles/-/1125235</link>
-      <guid isPermaLink="true">https://www.sanin-chuo.co.jp/articles/-/1125235</guid>
-      <description>【共同通信/山陰中央新報】詐欺容疑で逮捕された徳島県阿波市の市長の辞職に、市議会が30日に同意した。</description>
-      <pubDate>Mon, 30 Nov 2026 05:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
