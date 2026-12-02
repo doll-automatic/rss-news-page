@@ -5,7 +5,7 @@
     <link>https://raw.githubusercontent.com/doll-automatic/rss-news-page/main/feeds/tech.xml</link>
     <description>Claude が Web 検索で収集したニュース（生成AI、AI企業・サービスの発表、IT業界、スマートフォン・ガジェット、半導体）</description>
     <language>ja</language>
-    <lastBuildDate>Tue, 01 Dec 2026 18:02:31 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 00:02:13 +0000</lastBuildDate>
     <item>
       <title>AI向けGPU基板の増産に1715億円、イビデンが岐阜県の大野事業場に追加投資</title>
       <link>https://news.mynavi.jp/techplus/article/20261201-5448241</link>
@@ -35,6 +35,13 @@
       <pubDate>Tue, 01 Dec 2026 12:02:39 +0000</pubDate>
     </item>
     <item>
+      <title>Anthropicが未公開のClaudeで次世代暗号技術の安全性に疑問を投げかける数学的な研究成果を発表</title>
+      <link>https://gigazine.net/news/20261201-anthropic-claude-lattice-problem/</link>
+      <guid isPermaLink="true">https://gigazine.net/news/20261201-anthropic-claude-lattice-problem/</guid>
+      <description>【GIGAZINE】Anthropicが未公開のClaudeモデルによる格子暗号の理論論文4本を公開。準多項式時間の量子アルゴリズムが示されたが、現行のML-KEM等が破られたわけではない。</description>
+      <pubDate>Tue, 01 Dec 2026 03:00:00 +0000</pubDate>
+    </item>
+    <item>
       <title>エヌビディア、AI向け先端半導体の輸出管理を強化へ</title>
       <link>https://news.yahoo.co.jp/articles/39db24baae760dee8d79e43c1f7c89c5c32788ae</link>
       <guid isPermaLink="true">https://news.yahoo.co.jp/articles/39db24baae760dee8d79e43c1f7c89c5c32788ae</guid>
@@ -61,27 +68,6 @@
       <guid isPermaLink="true">https://gigazine.net/news/20261130-doj-case-trace-nvidia-chip</guid>
       <description>【GIGAZINE】米司法省が公表した4件の事件から、NVIDIA製AIチップの中国への密輸の実態を分析した記事。</description>
       <pubDate>Mon, 30 Nov 2026 03:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>トランプ氏、Nvidiaの新型AIチップ2種公開を予告「Blackwellは旧式になる」</title>
-      <link>https://finance.biggo.jp/news/81ba42f3-4375-4f2b-a940-b60697861cb0</link>
-      <guid isPermaLink="true">https://finance.biggo.jp/news/81ba42f3-4375-4f2b-a940-b60697861cb0</guid>
-      <description>【BigGo ファイナンス】トランプ米大統領が、Nvidiaが近くBlackwellを旧式にする新型AIチップ2種を公開すると予告した。製品名や時期は未発表で、フアンCEOは12月に議会へ出席予定。</description>
-      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>GTA6をプレイできるAI「ZETA」が登場</title>
-      <link>https://gigazine.net/news/20261130-moss-zeta-gaming-ai/</link>
-      <guid isPermaLink="true">https://gigazine.net/news/20261130-moss-zeta-gaming-ai/</guid>
-      <description>【GIGAZINE】GTA6をプレイできるゲーミングAI「ZETA」が登場したことをGIGAZINEが伝えている。</description>
-      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>前場に注目すべき3つのポイント～半導体やAI関連株のリバウンド機運が高まる～</title>
-      <link>https://zaikei.co.jp/article/20261130/879655.html</link>
-      <guid isPermaLink="true">https://zaikei.co.jp/article/20261130/879655.html</guid>
-      <description>【財経新聞】27日の米国市場で半導体株が大きく上昇したことを受け、30日の東京市場では半導体・AI関連株の買い戻しが見込まれると伝えた。</description>
-      <pubDate>Sun, 29 Nov 2026 23:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>

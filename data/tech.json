@@ -32,6 +32,14 @@
     "fetched_at": "2026-12-01T12:02:39.608746+00:00"
   },
   {
+    "title": "Anthropicが未公開のClaudeで次世代暗号技術の安全性に疑問を投げかける数学的な研究成果を発表",
+    "link": "https://gigazine.net/news/20261201-anthropic-claude-lattice-problem/",
+    "description": "Anthropicが未公開のClaudeモデルによる格子暗号の理論論文4本を公開。準多項式時間の量子アルゴリズムが示されたが、現行のML-KEM等が破られたわけではない。",
+    "source": "GIGAZINE",
+    "published": "2026-12-01T12:00:00+09:00",
+    "fetched_at": "2026-12-02T00:02:13.305907+00:00"
+  },
+  {
     "title": "エヌビディア、AI向け先端半導体の輸出管理を強化へ",
     "link": "https://news.yahoo.co.jp/articles/39db24baae760dee8d79e43c1f7c89c5c32788ae",
     "description": "NVIDIAは不正転用防止のため、海外データセンター事業者に管理ソフト導入を義務付けると発表した。",
@@ -62,29 +70,5 @@
     "source": "GIGAZINE",
     "published": "2026-11-30T12:00:00+09:00",
     "fetched_at": "2026-12-01T00:01:56.698263+00:00"
-  },
-  {
-    "title": "トランプ氏、Nvidiaの新型AIチップ2種公開を予告「Blackwellは旧式になる」",
-    "link": "https://finance.biggo.jp/news/81ba42f3-4375-4f2b-a940-b60697861cb0",
-    "description": "トランプ米大統領が、Nvidiaが近くBlackwellを旧式にする新型AIチップ2種を公開すると予告した。製品名や時期は未発表で、フアンCEOは12月に議会へ出席予定。",
-    "source": "BigGo ファイナンス",
-    "published": "2026-11-30T09:00:00+09:00",
-    "fetched_at": "2026-11-30T06:02:05.259907+00:00"
-  },
-  {
-    "title": "GTA6をプレイできるAI「ZETA」が登場",
-    "link": "https://gigazine.net/news/20261130-moss-zeta-gaming-ai/",
-    "description": "GTA6をプレイできるゲーミングAI「ZETA」が登場したことをGIGAZINEが伝えている。",
-    "source": "GIGAZINE",
-    "published": "2026-11-30T09:00:00+09:00",
-    "fetched_at": "2026-11-30T12:02:29.913689+00:00"
-  },
-  {
-    "title": "前場に注目すべき3つのポイント～半導体やAI関連株のリバウンド機運が高まる～",
-    "link": "https://zaikei.co.jp/article/20261130/879655.html",
-    "description": "27日の米国市場で半導体株が大きく上昇したことを受け、30日の東京市場では半導体・AI関連株の買い戻しが見込まれると伝えた。",
-    "source": "財経新聞",
-    "published": "2026-11-30T08:00:00+09:00",
-    "fetched_at": "2026-11-30T00:02:00.542780+00:00"
   }
 ]

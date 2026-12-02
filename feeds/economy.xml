@@ -5,7 +5,28 @@
     <link>https://raw.githubusercontent.com/doll-automatic/rss-news-page/main/feeds/economy.xml</link>
     <description>Claude が Web 検索で収集したニュース（日本経済、日経平均・株式市場、為替（円相場）、日銀・金融政策、企業決算）</description>
     <language>ja</language>
-    <lastBuildDate>Tue, 01 Dec 2026 18:02:31 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 00:02:13 +0000</lastBuildDate>
+    <item>
+      <title>【見通し】今日の株式見通し=堅調か 米国ではエヌビディアなどAI関連が大幅高</title>
+      <link>https://www.gaitame.com/media/entry/2026/12/02/081817</link>
+      <guid isPermaLink="true">https://www.gaitame.com/media/entry/2026/12/02/081817</guid>
+      <description>【外為どっとコム】米国株はAI関連株が相場を押し上げ、東京株式市場も堅調な始まりが見込まれる。</description>
+      <pubDate>Tue, 01 Dec 2026 23:18:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>【市場概況】東京為替見通し＝ドル円、米けん制後退で上値模索もクリスマスショックの株安円高警戒</title>
+      <link>https://www.gaitame.com/media/entry/2026/12/02/080020</link>
+      <guid isPermaLink="true">https://www.gaitame.com/media/entry/2026/12/02/080020</guid>
+      <description>【外為どっとコム】ドル円は160円台に乗せ、当局の為替介入への警戒感が意識される展開。株安・円高リスクにも注意が必要との見方。</description>
+      <pubDate>Tue, 01 Dec 2026 23:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>今日の為替市場ポイント：為替介入への警戒感が高まりやすく、ドルの上値は重くなりそう</title>
+      <link>https://www.zaikei.co.jp/article/20261202/880063.html</link>
+      <guid isPermaLink="true">https://www.zaikei.co.jp/article/20261202/880063.html</guid>
+      <description>【財経新聞】ドル円160円台で、介入警戒からドルの上値は重くなりやすいとの見方を紹介。</description>
+      <pubDate>Tue, 01 Dec 2026 23:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>日経平均終値285円高、売買交錯のAI株が映す迷い イビデン上昇は支え</title>
       <link>https://www.nikkei.com/article/DGXZQOFL0111JTR01C26A2000000/</link>
@@ -117,20 +138,6 @@
       <guid isPermaLink="true">https://finance.yahoo.co.jp/news/detail/11ae5edbefcee3b87af05aff0c45b048b40a7b91</guid>
       <description>【Yahoo!ファイナンス】30日前場の東京株式市場で日経平均は大幅に3日続伸。AI・半導体関連株の見直し買いが指数を押し上げた。</description>
       <pubDate>Mon, 30 Nov 2026 02:30:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>【本日の東京株式市場見通し】米半導体株高で５万９０００円回復を探る展開か――植田日銀総裁の発言が焦点</title>
-      <link>https://www.media-ir.com/news/?p=189842</link>
-      <guid isPermaLink="true">https://www.media-ir.com/news/?p=189842</guid>
-      <description>【media-ir】米半導体株高を受け、30日の日経平均は5万9000円回復を探る展開が見込まれる。植田日銀総裁の発言が焦点。</description>
-      <pubDate>Sun, 29 Nov 2026 23:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>【今日のドル円】160円の大台目前で週明けへ！植田日銀総裁のあいさつと11月末フローの行方</title>
-      <link>https://www.gaitame.com/media/entry/2026/11/30/062445</link>
-      <guid isPermaLink="true">https://www.gaitame.com/media/entry/2026/11/30/062445</guid>
-      <description>【外為どっとコム】ドル円は159円台半ばで推移し160円が意識される。植田日銀総裁のあいさつと月末フローが焦点。</description>
-      <pubDate>Sun, 29 Nov 2026 21:24:00 +0000</pubDate>
     </item>
   </channel>
 </rss>

@@ -5,7 +5,7 @@
     <link>https://raw.githubusercontent.com/doll-automatic/rss-news-page/main/feeds/domestic.xml</link>
     <description>Claude が Web 検索で収集したニュース（国内の政治・行政、社会、事件・事故、災害・天気の大きなニュース）</description>
     <language>ja</language>
-    <lastBuildDate>Tue, 01 Dec 2026 18:02:31 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 00:02:13 +0000</lastBuildDate>
     <item>
       <title>比例定数３１減法案、衆院通過 自維国、３党で反発押し切る</title>
       <link>https://373news.com/news/national/detail/2026120101000855/</link>
@@ -75,13 +75,6 @@
       <guid isPermaLink="true">https://www.sanin-chuo.co.jp/articles/-/1125235</guid>
       <description>【共同通信/山陰中央新報】詐欺容疑で逮捕された徳島県阿波市の市長の辞職に、市議会が30日に同意した。</description>
       <pubDate>Mon, 30 Nov 2026 05:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>埼玉県八潮市で住宅全焼、2人死亡</title>
-      <link>https://news.yahoo.co.jp/articles/d5601c6a2211469099d23a0bc45839837966d908</link>
-      <guid isPermaLink="true">https://news.yahoo.co.jp/articles/d5601c6a2211469099d23a0bc45839837966d908</guid>
-      <description>【共同通信】30日早朝、埼玉県八潮市で木造2階建て住宅が全焼し、焼け跡から2人の遺体が見つかった。住人の20代姉妹と連絡が取れておらず、警察が身元確認と出火原因を調べている。</description>
-      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
