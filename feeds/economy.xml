@@ -5,7 +5,21 @@
     <link>https://raw.githubusercontent.com/doll-automatic/rss-news-page/main/feeds/economy.xml</link>
     <description>Claude が Web 検索で収集したニュース（日本経済、日経平均・株式市場、為替（円相場）、日銀・金融政策、企業決算）</description>
     <language>ja</language>
-    <lastBuildDate>Wed, 02 Dec 2026 12:02:34 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 18:02:27 +0000</lastBuildDate>
+    <item>
+      <title>日経平均大引け：前日比276.88円高の60632.73円</title>
+      <link>https://www.zaikei.co.jp/article/20261202/880205.html</link>
+      <guid isPermaLink="true">https://www.zaikei.co.jp/article/20261202/880205.html</guid>
+      <description>【財経新聞】2日の日経平均は5日続伸し、276円高の6万632円で取引を終えた。</description>
+      <pubDate>Wed, 02 Dec 2026 18:02:27 +0000</pubDate>
+    </item>
+    <item>
+      <title>「６％中心、５％以上」要求決定 物価高上回る賃上げ、定着目指す―連合・２７年春闘方針</title>
+      <link>https://www.jiji.com/jc/article?k=2026120200129&amp;g=eco</link>
+      <guid isPermaLink="true">https://www.jiji.com/jc/article?k=2026120200129&amp;g=eco</guid>
+      <description>【時事ドットコム】連合は2027年春闘の賃上げ要求を「6％中心、5％以上」とする方針を決定した。</description>
+      <pubDate>Wed, 02 Dec 2026 18:02:27 +0000</pubDate>
+    </item>
     <item>
       <title>日経平均は393円高、金利上昇が重しに</title>
       <link>https://jp.investing.com/news/forex-news/article-1775926</link>

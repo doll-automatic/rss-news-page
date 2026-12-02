@@ -5,7 +5,14 @@
     <link>https://raw.githubusercontent.com/doll-automatic/rss-news-page/main/feeds/tech.xml</link>
     <description>Claude が Web 検索で収集したニュース（生成AI、AI企業・サービスの発表、IT業界、スマートフォン・ガジェット、半導体）</description>
     <language>ja</language>
-    <lastBuildDate>Wed, 02 Dec 2026 12:02:34 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 18:02:27 +0000</lastBuildDate>
+    <item>
+      <title>AWS AI Factories で Claude と OpenAI のモデルを自社データセンターで使えるようになりました</title>
+      <link>https://dev.classmethod.jp/articles/aws-ai-factories-claude-openai-on-premises/</link>
+      <guid isPermaLink="true">https://dev.classmethod.jp/articles/aws-ai-factories-claude-openai-on-premises/</guid>
+      <description>【クラスメソッド】AWS re:Inventで、AI Factories上でClaudeやOpenAIのモデルを顧客のデータセンター内で利用できるようになったと紹介。</description>
+      <pubDate>Wed, 02 Dec 2026 18:02:27 +0000</pubDate>
+    </item>
     <item>
       <title>カナダ政府、AI使用した攻撃受け一部公共サービス停止の可能性を警告</title>
       <link>https://www.techno-edge.net/article/2026/12/02/5868.html</link>

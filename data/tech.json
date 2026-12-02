@@ -1,5 +1,13 @@
 [
   {
+    "title": "AWS AI Factories で Claude と OpenAI のモデルを自社データセンターで使えるようになりました",
+    "link": "https://dev.classmethod.jp/articles/aws-ai-factories-claude-openai-on-premises/",
+    "description": "AWS re:Inventで、AI Factories上でClaudeやOpenAIのモデルを顧客のデータセンター内で利用できるようになったと紹介。",
+    "source": "クラスメソッド",
+    "published": null,
+    "fetched_at": "2026-12-02T18:02:27.933768+00:00"
+  },
+  {
     "title": "カナダ政府、AI使用した攻撃受け一部公共サービス停止の可能性を警告",
     "link": "https://www.techno-edge.net/article/2026/12/02/5868.html",
     "description": "カナダ政府は複数省庁のネットワークでAIツールを使った攻撃者による不正アクセスを検知し、一部公共サービスを停止する可能性を示した。",
