@@ -48,6 +48,22 @@
     "fetched_at": "2026-12-03T06:02:38.866408+00:00"
   },
   {
+    "title": "グーグル、音声応答が3倍高速な「Gemini 4 Live」 翻訳も強化",
+    "link": "https://www.watch.impress.co.jp/docs/news/2161582.html",
+    "description": "Googleが音声対話AI「Gemini 4 Live」を発表。応答開始は0.39秒で従来比3倍速、翻訳機能も強化された。",
+    "source": "Impress Watch",
+    "published": "2026-12-03T09:00:00+09:00",
+    "fetched_at": "2026-12-03T18:02:11.443809+00:00"
+  },
+  {
+    "title": "Google、リアルタイム音声モデル「Gemini 4 Live」「Gemini 4 Live Translate」を発表",
+    "link": "https://forest.watch.impress.co.jp/docs/news/2161424.html",
+    "description": "Googleがリアルタイム音声モデルと音声翻訳モデルを発表。70以上の言語の同時通訳に対応する。",
+    "source": "窓の杜",
+    "published": "2026-12-03T09:00:00+09:00",
+    "fetched_at": "2026-12-03T18:02:11.443809+00:00"
+  },
+  {
     "title": "AWS AI Factories で Claude と OpenAI のモデルを自社データセンターで使えるようになりました",
     "link": "https://dev.classmethod.jp/articles/aws-ai-factories-claude-openai-on-premises/",
     "description": "AWS re:Inventで、AI Factories上でClaudeやOpenAIのモデルを顧客のデータセンター内で利用できるようになったと紹介。",
@@ -102,13 +118,5 @@
     "source": "日本経済新聞",
     "published": null,
     "fetched_at": "2026-12-01T18:02:31.684931+00:00"
-  },
-  {
-    "title": "イビデン、AI半導体部品で2兆円投資構想 岐阜県内に工場用地取得",
-    "link": "https://nikkei.com/article/DGXZQOFD302D90Q6A131C2000000",
-    "description": "イビデンがAI半導体向け部品の増産へ、岐阜県内に新工場用地を取得し2兆円規模の投資構想を示した。",
-    "source": "日本経済新聞",
-    "published": null,
-    "fetched_at": "2026-12-01T12:02:39.608746+00:00"
   }
 ]

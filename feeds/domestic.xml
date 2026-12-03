@@ -5,7 +5,7 @@
     <link>https://raw.githubusercontent.com/doll-automatic/rss-news-page/main/feeds/domestic.xml</link>
     <description>Claude が Web 検索で収集したニュース（国内の政治・行政、社会、事件・事故、災害・天気の大きなニュース）</description>
     <language>ja</language>
-    <lastBuildDate>Thu, 03 Dec 2026 12:02:29 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 18:02:11 +0000</lastBuildDate>
     <item>
       <title>79歳被告に無期懲役判決 千葉地裁 柏の夫婦刺殺・住宅放火事件</title>
       <link>https://www.tokyo-np.co.jp/article/532249</link>
@@ -19,6 +19,20 @@
       <guid isPermaLink="true">https://www.nippon.com/ja/articles/-/58343</guid>
       <description>【時事通信】北九州市のアパート放火殺人事件で検察は58歳の元住人に死刑を求刑。弁護側は無罪を主張し、判決は2027年1月14日。</description>
       <pubDate>Thu, 03 Dec 2026 12:02:29 +0000</pubDate>
+    </item>
+    <item>
+      <title>大阪大で講義中にモバイルバッテリーが発火 女子学生が軽いやけど</title>
+      <link>https://news.yahoo.co.jp/articles/58c3c640d6408f735a08f8b93269b8bb502b0d23</link>
+      <guid isPermaLink="true">https://news.yahoo.co.jp/articles/58c3c640d6408f735a08f8b93269b8bb502b0d23</guid>
+      <description>【朝日新聞（Yahoo!ニュース）】大阪大箕面キャンパスで講義中に学生のモバイルバッテリーが発火し、学生1人が軽いやけど。400〜500人が一時避難した。</description>
+      <pubDate>Thu, 03 Dec 2026 03:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>名古屋駅前の3人死傷事故 被告の男(72)に拘禁刑4年6カ月の判決 名古屋地裁</title>
+      <link>https://news.yahoo.co.jp/articles/e8f29f4c4a6379ea8845224927b59876c23923fc</link>
+      <guid isPermaLink="true">https://news.yahoo.co.jp/articles/e8f29f4c4a6379ea8845224927b59876c23923fc</guid>
+      <description>【テレビ朝日系（Yahoo!ニュース）】名古屋地裁は完全責任能力があると認め、被告に拘禁刑4年6カ月を言い渡した。</description>
+      <pubDate>Thu, 03 Dec 2026 03:00:00 +0000</pubDate>
     </item>
     <item>
       <title>陸自長射程ミサイル、11日に北海道配備へ</title>
