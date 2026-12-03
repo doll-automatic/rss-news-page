@@ -5,7 +5,7 @@
     <link>https://raw.githubusercontent.com/doll-automatic/rss-news-page/main/feeds/tech.xml</link>
     <description>Claude が Web 検索で収集したニュース（生成AI、AI企業・サービスの発表、IT業界、スマートフォン・ガジェット、半導体）</description>
     <language>ja</language>
-    <lastBuildDate>Thu, 03 Dec 2026 00:02:14 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 06:02:38 +0000</lastBuildDate>
     <item>
       <title>自社のデータセンターでClaudeを動かす、AWSが機器の設置から運用まで担う「AI Factories」で初のオンプレミス提供</title>
       <link>https://www.techno-edge.net/article/2026/12/03/5885.html</link>
@@ -33,6 +33,13 @@
       <guid isPermaLink="true">https://www.watch.impress.co.jp/docs/news/2161289.html</guid>
       <description>【Impress Watch】Sakana AIが8カ国・地域でスマホ向けチャットアプリを公開した。</description>
       <pubDate>Thu, 03 Dec 2026 00:02:14 +0000</pubDate>
+    </item>
+    <item>
+      <title>ジェンスン・フアン氏、NVIDIAのAIチップが中国に流れているのを知っていたと認める。米議会による11時間超の聴取で</title>
+      <link>https://www.techno-edge.net/article/2026/12/03/5882.html</link>
+      <guid isPermaLink="true">https://www.techno-edge.net/article/2026/12/03/5882.html</guid>
+      <description>【テクノエッジ】NVIDIAのフアンCEOが、同社のAIチップが中国に流れていたことを把握していたと米議会の聴取で認めた。</description>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>AWS AI Factories で Claude と OpenAI のモデルを自社データセンターで使えるようになりました</title>
@@ -89,13 +96,6 @@
       <guid isPermaLink="true">https://nikkei.com/article/DGXZQOFD302D90Q6A131C2000000</guid>
       <description>【日本経済新聞】イビデンがAI半導体向け部品の増産へ、岐阜県内に新工場用地を取得し2兆円規模の投資構想を示した。</description>
       <pubDate>Tue, 01 Dec 2026 12:02:39 +0000</pubDate>
-    </item>
-    <item>
-      <title>Anthropicが未公開のClaudeで次世代暗号技術の安全性に疑問を投げかける数学的な研究成果を発表</title>
-      <link>https://gigazine.net/news/20261201-anthropic-claude-lattice-problem/</link>
-      <guid isPermaLink="true">https://gigazine.net/news/20261201-anthropic-claude-lattice-problem/</guid>
-      <description>【GIGAZINE】Anthropicが未公開のClaudeモデルによる格子暗号の理論論文4本を公開。準多項式時間の量子アルゴリズムが示されたが、現行のML-KEM等が破られたわけではない。</description>
-      <pubDate>Tue, 01 Dec 2026 03:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>

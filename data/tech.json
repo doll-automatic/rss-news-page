@@ -32,6 +32,14 @@
     "fetched_at": "2026-12-03T00:02:14.478201+00:00"
   },
   {
+    "title": "ジェンスン・フアン氏、NVIDIAのAIチップが中国に流れているのを知っていたと認める。米議会による11時間超の聴取で",
+    "link": "https://www.techno-edge.net/article/2026/12/03/5882.html",
+    "description": "NVIDIAのフアンCEOが、同社のAIチップが中国に流れていたことを把握していたと米議会の聴取で認めた。",
+    "source": "テクノエッジ",
+    "published": "2026-12-03T09:00:00+09:00",
+    "fetched_at": "2026-12-03T06:02:38.866408+00:00"
+  },
+  {
     "title": "AWS AI Factories で Claude と OpenAI のモデルを自社データセンターで使えるようになりました",
     "link": "https://dev.classmethod.jp/articles/aws-ai-factories-claude-openai-on-premises/",
     "description": "AWS re:Inventで、AI Factories上でClaudeやOpenAIのモデルを顧客のデータセンター内で利用できるようになったと紹介。",
@@ -94,13 +102,5 @@
     "source": "日本経済新聞",
     "published": null,
     "fetched_at": "2026-12-01T12:02:39.608746+00:00"
-  },
-  {
-    "title": "Anthropicが未公開のClaudeで次世代暗号技術の安全性に疑問を投げかける数学的な研究成果を発表",
-    "link": "https://gigazine.net/news/20261201-anthropic-claude-lattice-problem/",
-    "description": "Anthropicが未公開のClaudeモデルによる格子暗号の理論論文4本を公開。準多項式時間の量子アルゴリズムが示されたが、現行のML-KEM等が破られたわけではない。",
-    "source": "GIGAZINE",
-    "published": "2026-12-01T12:00:00+09:00",
-    "fetched_at": "2026-12-02T00:02:13.305907+00:00"
   }
 ]

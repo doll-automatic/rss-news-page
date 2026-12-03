@@ -5,7 +5,21 @@
     <link>https://raw.githubusercontent.com/doll-automatic/rss-news-page/main/feeds/economy.xml</link>
     <description>Claude が Web 検索で収集したニュース（日本経済、日経平均・株式市場、為替（円相場）、日銀・金融政策、企業決算）</description>
     <language>ja</language>
-    <lastBuildDate>Thu, 03 Dec 2026 00:02:14 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 06:02:38 +0000</lastBuildDate>
+    <item>
+      <title>後場の日経平均は893円高でスタート、三井金属やメイコーなどが上昇</title>
+      <link>https://zaikei.co.jp/article/20261203/880379.html</link>
+      <guid isPermaLink="true">https://zaikei.co.jp/article/20261203/880379.html</guid>
+      <description>【財経新聞】3日の後場の日経平均は前日比893円高の6万1526円で始まった。円安基調を背景に幅広い銘柄が買われた。</description>
+      <pubDate>Thu, 03 Dec 2026 03:50:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>東京外国為替市場概況・12時 ドル円、もみ合い</title>
+      <link>https://zai.diamond.jp/articles/-/500127</link>
+      <guid isPermaLink="true">https://zai.diamond.jp/articles/-/500127</guid>
+      <description>【ザイFX!】ドル円は160円台後半でもみ合い。為替介入への警戒感や日米財務相の会談予定が意識されている。</description>
+      <pubDate>Thu, 03 Dec 2026 03:35:00 +0000</pubDate>
+    </item>
     <item>
       <title>前場に注目すべき3つのポイント～内需株へのリバランスを意識も半導体やAI関連株の押し目狙い～</title>
       <link>https://www.zaikei.co.jp/article/20261203/880302.html</link>
@@ -138,13 +152,6 @@
       <guid isPermaLink="true">https://news.yahoo.co.jp/articles/116b104ed8b031558b315950f0f3996194922a2f</guid>
       <description>【ロイター】1日の日経平均は米株高を受け4日続伸し、終値は6万円台を維持した。</description>
       <pubDate>Tue, 01 Dec 2026 06:30:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>日経平均は373円高、米エヌビディアのフアンCEOの議会証言などに関心</title>
-      <link>https://www.zaikei.co.jp/article/20261201/879949.html</link>
-      <guid isPermaLink="true">https://www.zaikei.co.jp/article/20261201/879949.html</guid>
-      <description>【財経新聞】12月1日午後の日経平均は373円高。エヌビディアのフアンCEOの議会証言が注目材料となった。</description>
-      <pubDate>Tue, 01 Dec 2026 06:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>

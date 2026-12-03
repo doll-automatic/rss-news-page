@@ -5,7 +5,21 @@
     <link>https://raw.githubusercontent.com/doll-automatic/rss-news-page/main/feeds/domestic.xml</link>
     <description>Claude が Web 検索で収集したニュース（国内の政治・行政、社会、事件・事故、災害・天気の大きなニュース）</description>
     <language>ja</language>
-    <lastBuildDate>Thu, 03 Dec 2026 00:02:14 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 06:02:38 +0000</lastBuildDate>
+    <item>
+      <title>陸自長射程ミサイル、11日に北海道配備へ</title>
+      <link>https://www.excite.co.jp/news/article/Kyodo_1501022883657892435/</link>
+      <guid isPermaLink="true">https://www.excite.co.jp/news/article/Kyodo_1501022883657892435/</guid>
+      <description>【共同通信】防衛省は陸上自衛隊の長射程ミサイルを11日に北海道へ配備すると発表した。</description>
+      <pubDate>Thu, 03 Dec 2026 01:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>生後6カ月長女死亡 父親逮捕 死因は硬膜下血腫「泣きやまずイライラした」</title>
+      <link>https://news.ksb.co.jp/ann/article/17102196</link>
+      <guid isPermaLink="true">https://news.ksb.co.jp/ann/article/17102196</guid>
+      <description>【KSB瀬戸内海放送】生後6か月の長女を死亡させた疑いで逮捕された父親の事件で、死因は硬膜下血腫と判明した。</description>
+      <pubDate>Thu, 03 Dec 2026 01:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>「泣き止まずイライラした」生後6か月の娘に暴行し死亡させた疑い 39歳父親を逮捕 山梨</title>
       <link>https://news.yahoo.co.jp/articles/41d50e60166673cdc6578cf0b4bb2c4c6c8ce7ea</link>
@@ -82,13 +96,6 @@
       <guid isPermaLink="true">https://www.jiji.com/jc/article?k=2026120100103&amp;g=soc</guid>
       <description>【時事ドットコム】JR馬喰町駅で女性が突き落とされ死亡した事件で、逮捕された男がホームドアのない駅を選んだと供述している。</description>
       <pubDate>Tue, 01 Dec 2026 18:02:31 +0000</pubDate>
-    </item>
-    <item>
-      <title>比例定数31減法案、衆院通過 自維国、3党で反発押し切る</title>
-      <link>https://news.yahoo.co.jp/articles/61125e6c76ac91e7eabd95eb75fc181bb53e8d37</link>
-      <guid isPermaLink="true">https://news.yahoo.co.jp/articles/61125e6c76ac91e7eabd95eb75fc181bb53e8d37</guid>
-      <description>【共同通信】比例代表の定数を31削減する法案が、自民・維新・国民民主の賛成多数で衆院を通過した。</description>
-      <pubDate>Tue, 01 Dec 2026 03:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
