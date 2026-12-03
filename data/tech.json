@@ -1,5 +1,13 @@
 [
   {
+    "title": "NVIDIA、オープンAIモデル「Nemotron 4 Super」を2027年初頭に公開へ",
+    "link": "https://www.techno-edge.net/article/2026/12/03/5891.html",
+    "description": "NVIDIAが新世代オープンモデル「Nemotron 4」を発表。Superは2027年初頭、判断専用の80億パラメータモデルは12月中旬に公開予定。",
+    "source": "Techno-Edge",
+    "published": null,
+    "fetched_at": "2026-12-03T12:02:29.085055+00:00"
+  },
+  {
     "title": "自社のデータセンターでClaudeを動かす、AWSが機器の設置から運用まで担う「AI Factories」で初のオンプレミス提供",
     "link": "https://www.techno-edge.net/article/2026/12/03/5885.html",
     "description": "AWSとAnthropicが、Claudeを顧客自身のデータセンター内で実行できるオンプレミス提供を発表した。",
