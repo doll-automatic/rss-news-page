@@ -1,5 +1,37 @@
 [
   {
+    "title": "自社のデータセンターでClaudeを動かす、AWSが機器の設置から運用まで担う「AI Factories」で初のオンプレミス提供",
+    "link": "https://www.techno-edge.net/article/2026/12/03/5885.html",
+    "description": "AWSとAnthropicが、Claudeを顧客自身のデータセンター内で実行できるオンプレミス提供を発表した。",
+    "source": "Techno Edge",
+    "published": null,
+    "fetched_at": "2026-12-03T00:02:14.478201+00:00"
+  },
+  {
+    "title": "Google、音声対話AI「Gemini 4 Live」発表 応答開始0.39秒で従来の3倍速",
+    "link": "https://www.techno-edge.net/article/2026/12/03/5884.html",
+    "description": "応答開始0.39秒、同時通訳は70言語以上で2秒未満という音声対話AIをGoogleが発表した。",
+    "source": "Techno Edge",
+    "published": null,
+    "fetched_at": "2026-12-03T00:02:14.478201+00:00"
+  },
+  {
+    "title": "サカナAI、チャットアプリを公開 調べ物や考え事の伴走に",
+    "link": "https://www.nikkei.com/article/DGXZQOUC019GN0R01C26A2000000/",
+    "description": "Sakana AIがiOS・Android向けチャットアプリを公開した。現在は無料で、今後有料プランも予定する。",
+    "source": "日本経済新聞",
+    "published": null,
+    "fetched_at": "2026-12-03T00:02:14.478201+00:00"
+  },
+  {
+    "title": "Sakana AI、スマホ向けAIチャットアプリ公開 今後は有料プランも",
+    "link": "https://www.watch.impress.co.jp/docs/news/2161289.html",
+    "description": "Sakana AIが8カ国・地域でスマホ向けチャットアプリを公開した。",
+    "source": "Impress Watch",
+    "published": null,
+    "fetched_at": "2026-12-03T00:02:14.478201+00:00"
+  },
+  {
     "title": "AWS AI Factories で Claude と OpenAI のモデルを自社データセンターで使えるようになりました",
     "link": "https://dev.classmethod.jp/articles/aws-ai-factories-claude-openai-on-premises/",
     "description": "AWS re:Inventで、AI Factories上でClaudeやOpenAIのモデルを顧客のデータセンター内で利用できるようになったと紹介。",
@@ -70,29 +102,5 @@
     "source": "GIGAZINE",
     "published": "2026-12-01T12:00:00+09:00",
     "fetched_at": "2026-12-02T00:02:13.305907+00:00"
-  },
-  {
-    "title": "エヌビディア、AI向け先端半導体の輸出管理を強化へ",
-    "link": "https://news.yahoo.co.jp/articles/39db24baae760dee8d79e43c1f7c89c5c32788ae",
-    "description": "NVIDIAは不正転用防止のため、海外データセンター事業者に管理ソフト導入を義務付けると発表した。",
-    "source": "テレビ朝日系（ANN）/Yahoo!ニュース",
-    "published": null,
-    "fetched_at": "2026-12-01T00:01:56.698263+00:00"
-  },
-  {
-    "title": "エヌビディアのフアンCEO、1日に米下院で非公開聴取―中国への半導体密輸疑惑で追及",
-    "link": "https://www.zaikei.co.jp/article/20261201/879916.html",
-    "description": "エヌビディアのフアンCEOが、中国への半導体密輸疑惑を巡り米下院で非公開聴取を受ける。3日には上院での公開証言も予定。",
-    "source": "財経新聞",
-    "published": "2026-12-01T09:00:00+09:00",
-    "fetched_at": "2026-12-01T06:02:29.983097+00:00"
-  },
-  {
-    "title": "AIの性能向上を阻むのは計算能力だけではない、imec新CEOが語る半導体技術の課題",
-    "link": "https://news.mynavi.jp/techplus/article/20261201-5447957",
-    "description": "imecの新CEOがAIの性能向上に向けた半導体技術の課題を語った。",
-    "source": "マイナビニュース",
-    "published": "2026-12-01T08:00:00+09:00",
-    "fetched_at": "2026-12-01T00:01:56.698263+00:00"
   }
 ]

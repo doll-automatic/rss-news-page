@@ -5,7 +5,35 @@
     <link>https://raw.githubusercontent.com/doll-automatic/rss-news-page/main/feeds/tech.xml</link>
     <description>Claude が Web 検索で収集したニュース（生成AI、AI企業・サービスの発表、IT業界、スマートフォン・ガジェット、半導体）</description>
     <language>ja</language>
-    <lastBuildDate>Wed, 02 Dec 2026 18:02:27 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 00:02:14 +0000</lastBuildDate>
+    <item>
+      <title>自社のデータセンターでClaudeを動かす、AWSが機器の設置から運用まで担う「AI Factories」で初のオンプレミス提供</title>
+      <link>https://www.techno-edge.net/article/2026/12/03/5885.html</link>
+      <guid isPermaLink="true">https://www.techno-edge.net/article/2026/12/03/5885.html</guid>
+      <description>【Techno Edge】AWSとAnthropicが、Claudeを顧客自身のデータセンター内で実行できるオンプレミス提供を発表した。</description>
+      <pubDate>Thu, 03 Dec 2026 00:02:14 +0000</pubDate>
+    </item>
+    <item>
+      <title>Google、音声対話AI「Gemini 4 Live」発表 応答開始0.39秒で従来の3倍速</title>
+      <link>https://www.techno-edge.net/article/2026/12/03/5884.html</link>
+      <guid isPermaLink="true">https://www.techno-edge.net/article/2026/12/03/5884.html</guid>
+      <description>【Techno Edge】応答開始0.39秒、同時通訳は70言語以上で2秒未満という音声対話AIをGoogleが発表した。</description>
+      <pubDate>Thu, 03 Dec 2026 00:02:14 +0000</pubDate>
+    </item>
+    <item>
+      <title>サカナAI、チャットアプリを公開 調べ物や考え事の伴走に</title>
+      <link>https://www.nikkei.com/article/DGXZQOUC019GN0R01C26A2000000/</link>
+      <guid isPermaLink="true">https://www.nikkei.com/article/DGXZQOUC019GN0R01C26A2000000/</guid>
+      <description>【日本経済新聞】Sakana AIがiOS・Android向けチャットアプリを公開した。現在は無料で、今後有料プランも予定する。</description>
+      <pubDate>Thu, 03 Dec 2026 00:02:14 +0000</pubDate>
+    </item>
+    <item>
+      <title>Sakana AI、スマホ向けAIチャットアプリ公開 今後は有料プランも</title>
+      <link>https://www.watch.impress.co.jp/docs/news/2161289.html</link>
+      <guid isPermaLink="true">https://www.watch.impress.co.jp/docs/news/2161289.html</guid>
+      <description>【Impress Watch】Sakana AIが8カ国・地域でスマホ向けチャットアプリを公開した。</description>
+      <pubDate>Thu, 03 Dec 2026 00:02:14 +0000</pubDate>
+    </item>
     <item>
       <title>AWS AI Factories で Claude と OpenAI のモデルを自社データセンターで使えるようになりました</title>
       <link>https://dev.classmethod.jp/articles/aws-ai-factories-claude-openai-on-premises/</link>
@@ -68,27 +96,6 @@
       <guid isPermaLink="true">https://gigazine.net/news/20261201-anthropic-claude-lattice-problem/</guid>
       <description>【GIGAZINE】Anthropicが未公開のClaudeモデルによる格子暗号の理論論文4本を公開。準多項式時間の量子アルゴリズムが示されたが、現行のML-KEM等が破られたわけではない。</description>
       <pubDate>Tue, 01 Dec 2026 03:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>エヌビディア、AI向け先端半導体の輸出管理を強化へ</title>
-      <link>https://news.yahoo.co.jp/articles/39db24baae760dee8d79e43c1f7c89c5c32788ae</link>
-      <guid isPermaLink="true">https://news.yahoo.co.jp/articles/39db24baae760dee8d79e43c1f7c89c5c32788ae</guid>
-      <description>【テレビ朝日系（ANN）/Yahoo!ニュース】NVIDIAは不正転用防止のため、海外データセンター事業者に管理ソフト導入を義務付けると発表した。</description>
-      <pubDate>Tue, 01 Dec 2026 00:01:56 +0000</pubDate>
-    </item>
-    <item>
-      <title>エヌビディアのフアンCEO、1日に米下院で非公開聴取―中国への半導体密輸疑惑で追及</title>
-      <link>https://www.zaikei.co.jp/article/20261201/879916.html</link>
-      <guid isPermaLink="true">https://www.zaikei.co.jp/article/20261201/879916.html</guid>
-      <description>【財経新聞】エヌビディアのフアンCEOが、中国への半導体密輸疑惑を巡り米下院で非公開聴取を受ける。3日には上院での公開証言も予定。</description>
-      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>AIの性能向上を阻むのは計算能力だけではない、imec新CEOが語る半導体技術の課題</title>
-      <link>https://news.mynavi.jp/techplus/article/20261201-5447957</link>
-      <guid isPermaLink="true">https://news.mynavi.jp/techplus/article/20261201-5447957</guid>
-      <description>【マイナビニュース】imecの新CEOがAIの性能向上に向けた半導体技術の課題を語った。</description>
-      <pubDate>Mon, 30 Nov 2026 23:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>

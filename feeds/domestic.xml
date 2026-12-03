@@ -5,7 +5,28 @@
     <link>https://raw.githubusercontent.com/doll-automatic/rss-news-page/main/feeds/domestic.xml</link>
     <description>Claude が Web 検索で収集したニュース（国内の政治・行政、社会、事件・事故、災害・天気の大きなニュース）</description>
     <language>ja</language>
-    <lastBuildDate>Wed, 02 Dec 2026 18:02:27 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 00:02:14 +0000</lastBuildDate>
+    <item>
+      <title>「泣き止まずイライラした」生後6か月の娘に暴行し死亡させた疑い 39歳父親を逮捕 山梨</title>
+      <link>https://news.yahoo.co.jp/articles/41d50e60166673cdc6578cf0b4bb2c4c6c8ce7ea</link>
+      <guid isPermaLink="true">https://news.yahoo.co.jp/articles/41d50e60166673cdc6578cf0b4bb2c4c6c8ce7ea</guid>
+      <description>【YBS山梨放送】山梨県警は、生後6か月の娘を床にたたきつけ死亡させた疑いで39歳の父親を傷害致死容疑で逮捕した。</description>
+      <pubDate>Thu, 03 Dec 2026 00:02:14 +0000</pubDate>
+    </item>
+    <item>
+      <title>ホームから転落し女性死亡、東京 突き落としたか、２０代男逮捕</title>
+      <link>https://www.tokyo-np.co.jp/article/531763</link>
+      <guid isPermaLink="true">https://www.tokyo-np.co.jp/article/531763</guid>
+      <description>【東京新聞】東京・JR馬喰町駅で女性がホームから突き落とされ死亡した事件で、警視庁は20歳の男を逮捕した。</description>
+      <pubDate>Thu, 03 Dec 2026 00:02:14 +0000</pubDate>
+    </item>
+    <item>
+      <title>関文科相 政治資金パーティーを“後出し”説明 野党から追及やまず</title>
+      <link>https://news.infoseek.co.jp/article/ntv_2026120209726986/</link>
+      <guid isPermaLink="true">https://news.infoseek.co.jp/article/ntv_2026120209726986/</guid>
+      <description>【日テレNEWS】関文科相の政治資金パーティーをめぐる新たな説明に、野党が追及を続けている。</description>
+      <pubDate>Thu, 03 Dec 2026 00:02:14 +0000</pubDate>
+    </item>
     <item>
       <title>渡辺被告に死刑求刑 強盗致死罪で異例―「ルフィ」事件リーダー格・東京地裁</title>
       <link>https://www.jiji.com/jc/article?k=2026120200645&amp;g=soc</link>
@@ -68,27 +89,6 @@
       <guid isPermaLink="true">https://news.yahoo.co.jp/articles/61125e6c76ac91e7eabd95eb75fc181bb53e8d37</guid>
       <description>【共同通信】比例代表の定数を31削減する法案が、自民・維新・国民民主の賛成多数で衆院を通過した。</description>
       <pubDate>Tue, 01 Dec 2026 03:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>金正恩氏が専用列車で中国入りか 初の国賓、習近平氏と首脳会談へ</title>
-      <link>https://373news.com/news/national/detail/2026120101000216/</link>
-      <guid isPermaLink="true">https://373news.com/news/national/detail/2026120101000216/</guid>
-      <description>【南日本新聞/共同】北朝鮮の金正恩総書記が初の国賓として中国を訪問したもよう。習近平国家主席と会談する見通し。</description>
-      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>馬喰町駅でホームにいた女性が後ろから突き落とされ死亡 中国籍の男（20）逮捕</title>
-      <link>https://news.yahoo.co.jp/articles/aae9c7406cdf56e947b99b0949177ac66cc9b465</link>
-      <guid isPermaLink="true">https://news.yahoo.co.jp/articles/aae9c7406cdf56e947b99b0949177ac66cc9b465</guid>
-      <description>【日テレNEWS NNN】30日夜、JR馬喰町駅で19歳の女性が突き落とされ死亡。20歳の中国籍の男が逮捕され、容疑を認めている。</description>
-      <pubDate>Mon, 30 Nov 2026 23:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>交番に出頭の32歳男を逮捕 三軒茶屋駅近くで男性殴られ死亡 「口論になり手が出た」</title>
-      <link>https://news.yahoo.co.jp/articles/1b5447ae6378df76a28417f546b7223617589012</link>
-      <guid isPermaLink="true">https://news.yahoo.co.jp/articles/1b5447ae6378df76a28417f546b7223617589012</guid>
-      <description>【テレビ朝日系（ANN）】三軒茶屋駅近くで男性が殴られ死亡した事件で、出頭した福岡市の32歳の男が傷害致死容疑で逮捕された。口論になり手が出たと話している。</description>
-      <pubDate>Mon, 30 Nov 2026 18:02:27 +0000</pubDate>
     </item>
   </channel>
 </rss>
