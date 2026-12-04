@@ -1,5 +1,21 @@
 [
   {
+    "title": "富士通が推論処理を約10倍に高速化する「Kozuchi PHOTON」発表",
+    "link": "https://www.techno-edge.net/article/2026/12/04/5904.html",
+    "description": "既存のLLMを変換してGPUサーバー10台分の処理を1台で行える技術を発表。同日から実証実験を開始する。",
+    "source": "テクノエッジ",
+    "published": "2026-12-04T10:00:00+09:00",
+    "fetched_at": "2026-12-04T06:02:04.885532+00:00"
+  },
+  {
+    "title": "AnthropicやOpenAIなど米テック大手、耐量子暗号への移行急ぐよう共同声明",
+    "link": "https://www.techno-edge.net/article/2026/12/04/5896.html",
+    "description": "AIによる暗号関連の発見を背景に、米テック大手が耐量子暗号への早期移行を求める共同声明を出した。",
+    "source": "テクノエッジ",
+    "published": "2026-12-04T09:30:00+09:00",
+    "fetched_at": "2026-12-04T06:02:04.885532+00:00"
+  },
+  {
     "title": "エヌビディア株、下落──フアンCEOの純資産、米議会での証言後に一時約6762億円減",
     "link": "https://forbesjapan.com/articles/detail/109245",
     "description": "フアンCEOの米議会証言後にエヌビディア株が下落し、同氏の純資産が一時約6762億円減少した。",
@@ -14,6 +30,14 @@
     "source": "日本経済新聞",
     "published": null,
     "fetched_at": "2026-12-04T00:02:08.608303+00:00"
+  },
+  {
+    "title": "Googleがブラウザで2D・3Dゲームを作るAIツール「Pillowfort」公開、日本でも提供開始",
+    "link": "https://www.techno-edge.net/article/2026/12/04/5894.html",
+    "description": "Google Labsが実験的ツール「Pillowfort」を公開。画面に直接書き込んで修正を指示でき、日本も対象国に含まれる。",
+    "source": "テクノエッジ",
+    "published": "2026-12-04T09:00:00+09:00",
+    "fetched_at": "2026-12-04T06:02:04.885532+00:00"
   },
   {
     "title": "半導体後工程材料の売上目標を900億円から1500億円へ、AI需要で成長を加速させる富士フイルム",
@@ -110,13 +134,5 @@
     "source": "TechnoEdge",
     "published": null,
     "fetched_at": "2026-12-02T06:02:19.358703+00:00"
-  },
-  {
-    "title": "ZOZOTOWN、商品選びをサポートする生成AI機能を提供開始",
-    "link": "https://prtimes.jp/main/html/rd/p/000000635.000096287.html",
-    "description": "ZOZOが12月2日からZOZOTOWN上で、素材やサイズの質問回答、レビュー要約、類似商品検索ができる生成AI機能の提供を開始した。",
-    "source": "PR TIMES",
-    "published": "2026-12-02T10:00:00+09:00",
-    "fetched_at": "2026-12-02T12:02:34.204576+00:00"
   }
 ]

@@ -5,7 +5,21 @@
     <link>https://raw.githubusercontent.com/doll-automatic/rss-news-page/main/feeds/economy.xml</link>
     <description>Claude が Web 検索で収集したニュース（日本経済、日経平均・株式市場、為替（円相場）、日銀・金融政策、企業決算）</description>
     <language>ja</language>
-    <lastBuildDate>Fri, 04 Dec 2026 00:02:08 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 06:02:04 +0000</lastBuildDate>
+    <item>
+      <title>日経平均は1680円安、米雇用統計などに関心</title>
+      <link>https://zaikei.co.jp/article/20261204/880626.html</link>
+      <guid isPermaLink="true">https://zaikei.co.jp/article/20261204/880626.html</guid>
+      <description>【財経新聞】14時50分時点で日経平均は1680円安。半導体株が下押しし、米雇用統計発表を前に様子見ムードも。</description>
+      <pubDate>Fri, 04 Dec 2026 05:50:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>日経平均1000円安、オープンAIが水を差す 韓国急落</title>
+      <link>https://fx.minkabu.jp/news/386245</link>
+      <guid isPermaLink="true">https://fx.minkabu.jp/news/386245</guid>
+      <description>【みんかぶ FX】海外のAI関連ニュースを受け半導体株が売られ、日経平均は一時1000円安、韓国株も急落した。</description>
+      <pubDate>Fri, 04 Dec 2026 03:47:00 +0000</pubDate>
+    </item>
     <item>
       <title>半導体やAI関連株の買い戻しが強まる可能性／東京株オープニングコメント</title>
       <link>https://zaikei.co.jp/article/20261204/880513.html</link>
@@ -131,13 +145,6 @@
       <guid isPermaLink="true">https://www.oanda.jp/lab-education/market_news/20261202_usdjpy_160_intervention/</guid>
       <description>【OANDA証券】米雇用関連指標の強さで米金利が上昇し、ドル円は160円台後半へ。介入警戒が強まっている。</description>
       <pubDate>Wed, 02 Dec 2026 06:02:19 +0000</pubDate>
-    </item>
-    <item>
-      <title>日経平均、一時1100円超上昇…6万1400円台で推移</title>
-      <link>https://news.infoseek.co.jp/article/yomiuri_20261202_gyt1t00070/</link>
-      <guid isPermaLink="true">https://news.infoseek.co.jp/article/yomiuri_20261202_gyt1t00070/</guid>
-      <description>【読売新聞（Infoseek）】日経平均株価が一時1100円超上昇し、6万1400円台で推移した。</description>
-      <pubDate>Wed, 02 Dec 2026 02:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>

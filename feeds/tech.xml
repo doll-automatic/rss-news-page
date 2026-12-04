@@ -5,7 +5,21 @@
     <link>https://raw.githubusercontent.com/doll-automatic/rss-news-page/main/feeds/tech.xml</link>
     <description>Claude が Web 検索で収集したニュース（生成AI、AI企業・サービスの発表、IT業界、スマートフォン・ガジェット、半導体）</description>
     <language>ja</language>
-    <lastBuildDate>Fri, 04 Dec 2026 00:02:08 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 06:02:04 +0000</lastBuildDate>
+    <item>
+      <title>富士通が推論処理を約10倍に高速化する「Kozuchi PHOTON」発表</title>
+      <link>https://www.techno-edge.net/article/2026/12/04/5904.html</link>
+      <guid isPermaLink="true">https://www.techno-edge.net/article/2026/12/04/5904.html</guid>
+      <description>【テクノエッジ】既存のLLMを変換してGPUサーバー10台分の処理を1台で行える技術を発表。同日から実証実験を開始する。</description>
+      <pubDate>Fri, 04 Dec 2026 01:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>AnthropicやOpenAIなど米テック大手、耐量子暗号への移行急ぐよう共同声明</title>
+      <link>https://www.techno-edge.net/article/2026/12/04/5896.html</link>
+      <guid isPermaLink="true">https://www.techno-edge.net/article/2026/12/04/5896.html</guid>
+      <description>【テクノエッジ】AIによる暗号関連の発見を背景に、米テック大手が耐量子暗号への早期移行を求める共同声明を出した。</description>
+      <pubDate>Fri, 04 Dec 2026 00:30:00 +0000</pubDate>
+    </item>
     <item>
       <title>エヌビディア株、下落──フアンCEOの純資産、米議会での証言後に一時約6762億円減</title>
       <link>https://forbesjapan.com/articles/detail/109245</link>
@@ -19,6 +33,13 @@
       <guid isPermaLink="true">https://www.nikkei.com/article/DGXZQOUC243100U6A121C2000000/</guid>
       <description>【日本経済新聞】ラピダスは主力AI半導体の量産を先送りする一方、先行顧客向けの2027年度計画は維持する。</description>
       <pubDate>Fri, 04 Dec 2026 00:02:08 +0000</pubDate>
+    </item>
+    <item>
+      <title>Googleがブラウザで2D・3Dゲームを作るAIツール「Pillowfort」公開、日本でも提供開始</title>
+      <link>https://www.techno-edge.net/article/2026/12/04/5894.html</link>
+      <guid isPermaLink="true">https://www.techno-edge.net/article/2026/12/04/5894.html</guid>
+      <description>【テクノエッジ】Google Labsが実験的ツール「Pillowfort」を公開。画面に直接書き込んで修正を指示でき、日本も対象国に含まれる。</description>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>半導体後工程材料の売上目標を900億円から1500億円へ、AI需要で成長を加速させる富士フイルム</title>
@@ -103,13 +124,6 @@
       <guid isPermaLink="true">https://www.techno-edge.net/article/2026/12/02/5878.html</guid>
       <description>【TechnoEdge】試験運営のCBTSが、9試験の申込システムで第三者によるID・パスワード改ざんがあったと公表。ニュース検定では約53万件でマイページも閲覧された。</description>
       <pubDate>Wed, 02 Dec 2026 06:02:19 +0000</pubDate>
-    </item>
-    <item>
-      <title>ZOZOTOWN、商品選びをサポートする生成AI機能を提供開始</title>
-      <link>https://prtimes.jp/main/html/rd/p/000000635.000096287.html</link>
-      <guid isPermaLink="true">https://prtimes.jp/main/html/rd/p/000000635.000096287.html</guid>
-      <description>【PR TIMES】ZOZOが12月2日からZOZOTOWN上で、素材やサイズの質問回答、レビュー要約、類似商品検索ができる生成AI機能の提供を開始した。</description>
-      <pubDate>Wed, 02 Dec 2026 01:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>

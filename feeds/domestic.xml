@@ -5,7 +5,14 @@
     <link>https://raw.githubusercontent.com/doll-automatic/rss-news-page/main/feeds/domestic.xml</link>
     <description>Claude が Web 検索で収集したニュース（国内の政治・行政、社会、事件・事故、災害・天気の大きなニュース）</description>
     <language>ja</language>
-    <lastBuildDate>Fri, 04 Dec 2026 00:02:08 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 06:02:04 +0000</lastBuildDate>
+    <item>
+      <title>「議会を壊すな」衆院比例代表31減に国会前で抗議デモ</title>
+      <link>https://tokyo-np.co.jp/article/532527</link>
+      <guid isPermaLink="true">https://tokyo-np.co.jp/article/532527</guid>
+      <description>【東京新聞】衆院比例代表の定数を31減らす法案の可決を受け、国会前で抗議デモが行われた。</description>
+      <pubDate>Thu, 03 Dec 2026 13:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>79歳被告に無期懲役判決 千葉地裁 柏の夫婦刺殺・住宅放火事件</title>
       <link>https://www.tokyo-np.co.jp/article/532249</link>
@@ -110,20 +117,6 @@
       <guid isPermaLink="true">https://www.jiji.com/jc/article?k=2026120200521&amp;g=pol&amp;m=rss</guid>
       <description>【時事ドットコム】首相公式Xへの芋煮写真の無断投稿について、広報スタッフが釈明した。</description>
       <pubDate>Wed, 02 Dec 2026 06:02:19 +0000</pubDate>
-    </item>
-    <item>
-      <title>ルフィ事件Gトップに死刑求刑 検察「人の死を意に介さない」</title>
-      <link>https://news.ksb.co.jp/ann/article/17100691</link>
-      <guid isPermaLink="true">https://news.ksb.co.jp/ann/article/17100691</guid>
-      <description>【KSB瀬戸内海放送（ANN）】東京地裁で2日、ルフィグループのトップ被告に検察が死刑を求刑。判決は14日に言い渡される予定。</description>
-      <pubDate>Wed, 02 Dec 2026 06:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>首相、会期内成立を指示 減税・定数減法案巡り</title>
-      <link>https://373news.com/news/national/detail/2026120201001649</link>
-      <guid isPermaLink="true">https://373news.com/news/national/detail/2026120201001649</guid>
-      <description>【南日本新聞（共同）】高市首相は2日、会期末の12日までに消費減税法案と定数削減法案の成立を図るよう指示した。</description>
-      <pubDate>Wed, 02 Dec 2026 03:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
