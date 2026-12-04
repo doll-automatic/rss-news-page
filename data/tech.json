@@ -1,5 +1,29 @@
 [
   {
+    "title": "エヌビディア株、下落──フアンCEOの純資産、米議会での証言後に一時約6762億円減",
+    "link": "https://forbesjapan.com/articles/detail/109245",
+    "description": "フアンCEOの米議会証言後にエヌビディア株が下落し、同氏の純資産が一時約6762億円減少した。",
+    "source": "Forbes JAPAN",
+    "published": null,
+    "fetched_at": "2026-12-04T00:02:08.608303+00:00"
+  },
+  {
+    "title": "ラピダス、主力AI半導体量産を先送り 先行顧客向けは27年度計画維持",
+    "link": "https://www.nikkei.com/article/DGXZQOUC243100U6A121C2000000/",
+    "description": "ラピダスは主力AI半導体の量産を先送りする一方、先行顧客向けの2027年度計画は維持する。",
+    "source": "日本経済新聞",
+    "published": null,
+    "fetched_at": "2026-12-04T00:02:08.608303+00:00"
+  },
+  {
+    "title": "半導体後工程材料の売上目標を900億円から1500億円へ、AI需要で成長を加速させる富士フイルム",
+    "link": "https://news.mynavi.jp/techplus/article/20261204-5473681",
+    "description": "富士フイルムは、AI需要を背景に半導体後工程材料の売上目標を900億円から1500億円へ引き上げた。",
+    "source": "マイナビニュース",
+    "published": "2026-12-04T08:00:00+09:00",
+    "fetched_at": "2026-12-04T00:02:08.608303+00:00"
+  },
+  {
     "title": "NVIDIA、オープンAIモデル「Nemotron 4 Super」を2027年初頭に公開へ",
     "link": "https://www.techno-edge.net/article/2026/12/03/5891.html",
     "description": "NVIDIAが新世代オープンモデル「Nemotron 4」を発表。Superは2027年初頭、判断専用の80億パラメータモデルは12月中旬に公開予定。",
@@ -94,29 +118,5 @@
     "source": "PR TIMES",
     "published": "2026-12-02T10:00:00+09:00",
     "fetched_at": "2026-12-02T12:02:34.204576+00:00"
-  },
-  {
-    "title": "AI向けGPU基板の増産に1715億円、イビデンが岐阜県の大野事業場に追加投資",
-    "link": "https://news.mynavi.jp/techplus/article/20261201-5448241",
-    "description": "イビデンはGPU向けICパッケージ基板の増産のため、大野事業場に約1715億円を追加投資する。",
-    "source": "マイナビニュース",
-    "published": null,
-    "fetched_at": "2026-12-01T18:02:31.684931+00:00"
-  },
-  {
-    "title": "アイシン　省エネＡＩ半導体を開発　東北大と協力、電力半減",
-    "link": "https://www.chukei-news.co.jp/news/2026/12/01/OK0002612010101_01/",
-    "description": "アイシンが東北大と省エネAI半導体を開発し、自動車の検知機能に採用する。",
-    "source": "中部経済新聞",
-    "published": null,
-    "fetched_at": "2026-12-01T18:02:31.684931+00:00"
-  },
-  {
-    "title": "クアルコム、日本でロボット開発拠点始動 フィジカルAI支援",
-    "link": "https://www.nikkei.com/article/DGXZQOUC0148H0R01C26A2000000/",
-    "description": "米クアルコムが日本でロボット開発拠点を始動し、フィジカルAIを支援する。",
-    "source": "日本経済新聞",
-    "published": null,
-    "fetched_at": "2026-12-01T18:02:31.684931+00:00"
   }
 ]

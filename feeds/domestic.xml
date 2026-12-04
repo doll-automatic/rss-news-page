@@ -5,7 +5,7 @@
     <link>https://raw.githubusercontent.com/doll-automatic/rss-news-page/main/feeds/domestic.xml</link>
     <description>Claude が Web 検索で収集したニュース（国内の政治・行政、社会、事件・事故、災害・天気の大きなニュース）</description>
     <language>ja</language>
-    <lastBuildDate>Thu, 03 Dec 2026 18:02:11 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 00:02:08 +0000</lastBuildDate>
     <item>
       <title>79歳被告に無期懲役判決 千葉地裁 柏の夫婦刺殺・住宅放火事件</title>
       <link>https://www.tokyo-np.co.jp/article/532249</link>
@@ -21,6 +21,13 @@
       <pubDate>Thu, 03 Dec 2026 12:02:29 +0000</pubDate>
     </item>
     <item>
+      <title>消費税減税と定数減法案 参院野党、並行審議認めず</title>
+      <link>https://www.sanin-chuo.co.jp/articles/-/1128013</link>
+      <guid isPermaLink="true">https://www.sanin-chuo.co.jp/articles/-/1128013</guid>
+      <description>【山陰中央新報】参院野党は消費税減税法案と衆院定数削減法案の並行審議を認めない立場。4日に4時間の質疑で与野党が折り合った。</description>
+      <pubDate>Thu, 03 Dec 2026 11:00:00 +0000</pubDate>
+    </item>
+    <item>
       <title>大阪大で講義中にモバイルバッテリーが発火 女子学生が軽いやけど</title>
       <link>https://news.yahoo.co.jp/articles/58c3c640d6408f735a08f8b93269b8bb502b0d23</link>
       <guid isPermaLink="true">https://news.yahoo.co.jp/articles/58c3c640d6408f735a08f8b93269b8bb502b0d23</guid>
@@ -32,6 +39,13 @@
       <link>https://news.yahoo.co.jp/articles/e8f29f4c4a6379ea8845224927b59876c23923fc</link>
       <guid isPermaLink="true">https://news.yahoo.co.jp/articles/e8f29f4c4a6379ea8845224927b59876c23923fc</guid>
       <description>【テレビ朝日系（Yahoo!ニュース）】名古屋地裁は完全責任能力があると認め、被告に拘禁刑4年6カ月を言い渡した。</description>
+      <pubDate>Thu, 03 Dec 2026 03:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>大阪大の教室でモバイルバッテリー発火、学生1人やけど 講義中400～500人一時避難</title>
+      <link>https://news.yahoo.co.jp/articles/94d1f8a9e1584209e2c2afbcd7b02178995d5423</link>
+      <guid isPermaLink="true">https://news.yahoo.co.jp/articles/94d1f8a9e1584209e2c2afbcd7b02178995d5423</guid>
+      <description>【産経新聞】3日朝、大阪大箕面キャンパスで講義中にモバイルバッテリーが発火し、学生1人が軽いやけど。400～500人が一時避難した。</description>
       <pubDate>Thu, 03 Dec 2026 03:00:00 +0000</pubDate>
     </item>
     <item>
@@ -110,20 +124,6 @@
       <guid isPermaLink="true">https://373news.com/news/national/detail/2026120201001649</guid>
       <description>【南日本新聞（共同）】高市首相は2日、会期末の12日までに消費減税法案と定数削減法案の成立を図るよう指示した。</description>
       <pubDate>Wed, 02 Dec 2026 03:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>比例定数３１減法案、衆院通過 自維国、３党で反発押し切る</title>
-      <link>https://373news.com/news/national/detail/2026120101000855/</link>
-      <guid isPermaLink="true">https://373news.com/news/national/detail/2026120101000855/</guid>
-      <description>【共同通信】衆院議員の比例定数を31削減する法案が自民・維新・国民民主の賛成で衆院を通過し、参院へ送られた。</description>
-      <pubDate>Tue, 01 Dec 2026 18:02:31 +0000</pubDate>
-    </item>
-    <item>
-      <title>「ホームドアない駅選んだ」 逮捕の男、無言でいきなり両肩押す―ＪＲ馬喰町駅突き落とし</title>
-      <link>https://www.jiji.com/jc/article?k=2026120100103&amp;g=soc</link>
-      <guid isPermaLink="true">https://www.jiji.com/jc/article?k=2026120100103&amp;g=soc</guid>
-      <description>【時事ドットコム】JR馬喰町駅で女性が突き落とされ死亡した事件で、逮捕された男がホームドアのない駅を選んだと供述している。</description>
-      <pubDate>Tue, 01 Dec 2026 18:02:31 +0000</pubDate>
     </item>
   </channel>
 </rss>

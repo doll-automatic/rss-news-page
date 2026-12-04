@@ -5,7 +5,14 @@
     <link>https://raw.githubusercontent.com/doll-automatic/rss-news-page/main/feeds/economy.xml</link>
     <description>Claude が Web 検索で収集したニュース（日本経済、日経平均・株式市場、為替（円相場）、日銀・金融政策、企業決算）</description>
     <language>ja</language>
-    <lastBuildDate>Thu, 03 Dec 2026 18:02:11 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 00:02:08 +0000</lastBuildDate>
+    <item>
+      <title>半導体やAI関連株の買い戻しが強まる可能性／東京株オープニングコメント</title>
+      <link>https://zaikei.co.jp/article/20261204/880513.html</link>
+      <guid isPermaLink="true">https://zaikei.co.jp/article/20261204/880513.html</guid>
+      <description>【財経新聞】4日の東京株式市場は、半導体やAI関連株への買い戻しが強まる可能性があるとの見方が出ている。</description>
+      <pubDate>Thu, 03 Dec 2026 23:30:00 +0000</pubDate>
+    </item>
     <item>
       <title>日経平均大引け：前日比977.17円高の61609.90円</title>
       <link>https://zai.diamond.jp/articles/-/500141</link>
@@ -19,6 +26,13 @@
       <guid isPermaLink="true">https://fx.minkabu.jp/news/386112</guid>
       <description>【みんかぶ】ドル円は160円台後半で推移。円安是正介入への警戒感や日米財務相会談を控え、神経質な展開となった。</description>
       <pubDate>Thu, 03 Dec 2026 12:02:29 +0000</pubDate>
+    </item>
+    <item>
+      <title>【株式市場】大引け、日経平均は９７７円高と６日続伸、６万１６００円台回復、ＡＩ・半導体株が上昇をけん引</title>
+      <link>https://www.media-ir.com/news/?p=190299</link>
+      <guid isPermaLink="true">https://www.media-ir.com/news/?p=190299</guid>
+      <description>【メディアIR】3日の日経平均は977円高の6万1609円90銭と6日続伸。AI・半導体株が相場を押し上げた。</description>
+      <pubDate>Thu, 03 Dec 2026 06:30:00 +0000</pubDate>
     </item>
     <item>
       <title>後場の日経平均は893円高でスタート、三井金属やメイコーなどが上昇</title>
@@ -124,41 +138,6 @@
       <guid isPermaLink="true">https://news.infoseek.co.jp/article/yomiuri_20261202_gyt1t00070/</guid>
       <description>【読売新聞（Infoseek）】日経平均株価が一時1100円超上昇し、6万1400円台で推移した。</description>
       <pubDate>Wed, 02 Dec 2026 02:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>【見通し】今日の株式見通し=堅調か 米国ではエヌビディアなどAI関連が大幅高</title>
-      <link>https://www.gaitame.com/media/entry/2026/12/02/081817</link>
-      <guid isPermaLink="true">https://www.gaitame.com/media/entry/2026/12/02/081817</guid>
-      <description>【外為どっとコム】米国株はAI関連株が相場を押し上げ、東京株式市場も堅調な始まりが見込まれる。</description>
-      <pubDate>Tue, 01 Dec 2026 23:18:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>【市場概況】東京為替見通し＝ドル円、米けん制後退で上値模索もクリスマスショックの株安円高警戒</title>
-      <link>https://www.gaitame.com/media/entry/2026/12/02/080020</link>
-      <guid isPermaLink="true">https://www.gaitame.com/media/entry/2026/12/02/080020</guid>
-      <description>【外為どっとコム】ドル円は160円台に乗せ、当局の為替介入への警戒感が意識される展開。株安・円高リスクにも注意が必要との見方。</description>
-      <pubDate>Tue, 01 Dec 2026 23:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>今日の為替市場ポイント：為替介入への警戒感が高まりやすく、ドルの上値は重くなりそう</title>
-      <link>https://www.zaikei.co.jp/article/20261202/880063.html</link>
-      <guid isPermaLink="true">https://www.zaikei.co.jp/article/20261202/880063.html</guid>
-      <description>【財経新聞】ドル円160円台で、介入警戒からドルの上値は重くなりやすいとの見方を紹介。</description>
-      <pubDate>Tue, 01 Dec 2026 23:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>日経平均終値285円高、売買交錯のAI株が映す迷い イビデン上昇は支え</title>
-      <link>https://www.nikkei.com/article/DGXZQOFL0111JTR01C26A2000000/</link>
-      <guid isPermaLink="true">https://www.nikkei.com/article/DGXZQOFL0111JTR01C26A2000000/</guid>
-      <description>【日本経済新聞】日経平均は285円高。AI株は売買が交錯し、イビデンの上昇が支えとなった。</description>
-      <pubDate>Tue, 01 Dec 2026 18:02:31 +0000</pubDate>
-    </item>
-    <item>
-      <title>東証大引け 日経平均は4日続伸 配当再投資や先物買いが押し上げ</title>
-      <link>https://www.nikkei.com/article/DGXZQOFL0157X0R01C26A2000000/</link>
-      <guid isPermaLink="true">https://www.nikkei.com/article/DGXZQOFL0157X0R01C26A2000000/</guid>
-      <description>【日本経済新聞】東証大引けで日経平均は4日続伸。配当再投資や先物買いが相場を押し上げた。</description>
-      <pubDate>Tue, 01 Dec 2026 18:02:31 +0000</pubDate>
     </item>
   </channel>
 </rss>

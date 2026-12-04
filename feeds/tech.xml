@@ -5,7 +5,28 @@
     <link>https://raw.githubusercontent.com/doll-automatic/rss-news-page/main/feeds/tech.xml</link>
     <description>Claude が Web 検索で収集したニュース（生成AI、AI企業・サービスの発表、IT業界、スマートフォン・ガジェット、半導体）</description>
     <language>ja</language>
-    <lastBuildDate>Thu, 03 Dec 2026 18:02:11 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 00:02:08 +0000</lastBuildDate>
+    <item>
+      <title>エヌビディア株、下落──フアンCEOの純資産、米議会での証言後に一時約6762億円減</title>
+      <link>https://forbesjapan.com/articles/detail/109245</link>
+      <guid isPermaLink="true">https://forbesjapan.com/articles/detail/109245</guid>
+      <description>【Forbes JAPAN】フアンCEOの米議会証言後にエヌビディア株が下落し、同氏の純資産が一時約6762億円減少した。</description>
+      <pubDate>Fri, 04 Dec 2026 00:02:08 +0000</pubDate>
+    </item>
+    <item>
+      <title>ラピダス、主力AI半導体量産を先送り 先行顧客向けは27年度計画維持</title>
+      <link>https://www.nikkei.com/article/DGXZQOUC243100U6A121C2000000/</link>
+      <guid isPermaLink="true">https://www.nikkei.com/article/DGXZQOUC243100U6A121C2000000/</guid>
+      <description>【日本経済新聞】ラピダスは主力AI半導体の量産を先送りする一方、先行顧客向けの2027年度計画は維持する。</description>
+      <pubDate>Fri, 04 Dec 2026 00:02:08 +0000</pubDate>
+    </item>
+    <item>
+      <title>半導体後工程材料の売上目標を900億円から1500億円へ、AI需要で成長を加速させる富士フイルム</title>
+      <link>https://news.mynavi.jp/techplus/article/20261204-5473681</link>
+      <guid isPermaLink="true">https://news.mynavi.jp/techplus/article/20261204-5473681</guid>
+      <description>【マイナビニュース】富士フイルムは、AI需要を背景に半導体後工程材料の売上目標を900億円から1500億円へ引き上げた。</description>
+      <pubDate>Thu, 03 Dec 2026 23:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>NVIDIA、オープンAIモデル「Nemotron 4 Super」を2027年初頭に公開へ</title>
       <link>https://www.techno-edge.net/article/2026/12/03/5891.html</link>
@@ -89,27 +110,6 @@
       <guid isPermaLink="true">https://prtimes.jp/main/html/rd/p/000000635.000096287.html</guid>
       <description>【PR TIMES】ZOZOが12月2日からZOZOTOWN上で、素材やサイズの質問回答、レビュー要約、類似商品検索ができる生成AI機能の提供を開始した。</description>
       <pubDate>Wed, 02 Dec 2026 01:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>AI向けGPU基板の増産に1715億円、イビデンが岐阜県の大野事業場に追加投資</title>
-      <link>https://news.mynavi.jp/techplus/article/20261201-5448241</link>
-      <guid isPermaLink="true">https://news.mynavi.jp/techplus/article/20261201-5448241</guid>
-      <description>【マイナビニュース】イビデンはGPU向けICパッケージ基板の増産のため、大野事業場に約1715億円を追加投資する。</description>
-      <pubDate>Tue, 01 Dec 2026 18:02:31 +0000</pubDate>
-    </item>
-    <item>
-      <title>アイシン　省エネＡＩ半導体を開発　東北大と協力、電力半減</title>
-      <link>https://www.chukei-news.co.jp/news/2026/12/01/OK0002612010101_01/</link>
-      <guid isPermaLink="true">https://www.chukei-news.co.jp/news/2026/12/01/OK0002612010101_01/</guid>
-      <description>【中部経済新聞】アイシンが東北大と省エネAI半導体を開発し、自動車の検知機能に採用する。</description>
-      <pubDate>Tue, 01 Dec 2026 18:02:31 +0000</pubDate>
-    </item>
-    <item>
-      <title>クアルコム、日本でロボット開発拠点始動 フィジカルAI支援</title>
-      <link>https://www.nikkei.com/article/DGXZQOUC0148H0R01C26A2000000/</link>
-      <guid isPermaLink="true">https://www.nikkei.com/article/DGXZQOUC0148H0R01C26A2000000/</guid>
-      <description>【日本経済新聞】米クアルコムが日本でロボット開発拠点を始動し、フィジカルAIを支援する。</description>
-      <pubDate>Tue, 01 Dec 2026 18:02:31 +0000</pubDate>
     </item>
   </channel>
 </rss>
